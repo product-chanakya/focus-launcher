@@ -30,7 +30,7 @@ class WorkersTest {
             dao.hold(HeldRow("t1", "com.android.shell", "Sale", "Big sale", now))
             dao.hold(HeldRow("t2", "com.android.shell", "News", "Headline", now))
         }
-        val result = runBlocking { TestListenableWorkerBuilder<DigestWorker>(ctx).build().doWork() }
+        val result = runBlocking { TestListenableWorkerBuilder<DigestWorker>(Shell.app).build().doWork() }
         assertEquals(ListenableWorker.Result.success(), result)
 
         val nm = ctx.getSystemService(NotificationManager::class.java)
@@ -48,7 +48,7 @@ class WorkersTest {
     @Test fun usageSaveWritesTodaysSummary() {
         Shell.run("appops set app.focushome GET_USAGE_STATS allow")
         Shell.resetSettings { it.copy(budgetMinutes = 120) }
-        val result = runBlocking { TestListenableWorkerBuilder<UsageSaveWorker>(ctx).build().doWork() }
+        val result = runBlocking { TestListenableWorkerBuilder<UsageSaveWorker>(Shell.app).build().doWork() }
         assertEquals(ListenableWorker.Result.success(), result)
         val row = runBlocking { Shell.app.db.dao().summary(LocalDate.now().toString()) }
         assertNotNull("No summary saved for today", row)
