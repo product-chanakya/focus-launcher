@@ -74,7 +74,7 @@ fun HomeScreen(vm: MainViewModel, onOpen: (String) -> Unit) {
         } else {
             BudgetBar(used = today.totalMinutes, budget = s.budgetMinutes)
             Spacer(Modifier.height(12.dp))
-            today.apps.take(3).forEach { app ->
+            today.apps.filter { it.pkg in labelOf }.take(3).forEach { app ->
                 Row(Modifier.fillMaxWidth().padding(vertical = 2.dp)) {
                     Text(labelOf[app.pkg] ?: app.pkg, Modifier.weight(1f), color = MaterialTheme.colorScheme.onSurfaceVariant)
                     Text(fmt(app.minutes), color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -188,6 +188,7 @@ private fun BudgetBar(used: Int, budget: Int) {
         progress = { (used.toFloat() / budget.coerceAtLeast(1)).coerceIn(0f, 1f) },
         modifier = Modifier.fillMaxWidth().height(6.dp),
         color = color,
+        drawStopIndicator = {},
     )
     if (over) {
         Text("${fmt(used - budget)} over budget", style = MaterialTheme.typography.bodySmall, color = color)

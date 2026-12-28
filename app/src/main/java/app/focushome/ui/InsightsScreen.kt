@@ -61,10 +61,10 @@ fun InsightsScreen(vm: MainViewModel) {
         item {
             Text("Top apps today", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 12.dp))
         }
-        items(today.apps.take(10), key = { it.pkg }) { app ->
+        items(today.apps.filter { it.pkg in labelOf }.take(10), key = { it.pkg }) { app ->
             Row(Modifier.fillMaxWidth()) {
                 Text(labelOf[app.pkg] ?: app.pkg, Modifier.weight(1f))
-                Text("${fmt(app.minutes)} · ${app.opens} opens", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text("${fmt(app.minutes)} · ${app.opens} ${if (app.opens == 1) "open" else "opens"}", color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
         item {
@@ -78,6 +78,7 @@ fun InsightsScreen(vm: MainViewModel) {
                     progress = { (day.totalMinutes.toFloat() / s.budgetMinutes.coerceAtLeast(1)).coerceIn(0f, 1f) },
                     modifier = Modifier.weight(1f).height(6.dp),
                     color = if (over) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.primary,
+                    drawStopIndicator = {},
                 )
                 Text(fmt(day.totalMinutes), Modifier.width(72.dp).padding(start = 8.dp))
             }

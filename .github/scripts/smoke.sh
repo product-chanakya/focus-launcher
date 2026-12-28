@@ -20,7 +20,8 @@ done
 
 # Make it the default home app, then press Home.
 adb shell cmd role add-role-holder android.app.role.HOME app.focushome
-adb shell cmd role get-role-holders android.app.role.HOME | tee -a "$OUT/summary.txt"
+holders() { adb shell dumpsys role | tr -d '\r' | grep -A4 "name=$1" | grep -m1 holders; }
+log "home holders: $(holders android.app.role.HOME)"
 adb shell input keyevent KEYCODE_HOME; shot 03-home-key
 resumed | grep -q 'app.focushome/.MainActivity' && log "PASS home button opens Focus Home" || log "FAIL home button: $(resumed)"
 
@@ -28,7 +29,7 @@ resumed | grep -q 'app.focushome/.MainActivity' && log "PASS home button opens F
 
 # Assistant picker: try to make it the default digital assistant and press the assist key.
 adb shell cmd role add-role-holder android.app.role.ASSISTANT app.focushome 2>&1 | tee -a "$OUT/summary.txt"
-holders=$(adb shell cmd role get-role-holders android.app.role.ASSISTANT | tr -d '\r')
+holders=$(holders android.app.role.ASSISTANT)
 log "assistant holders: $holders"
 if echo "$holders" | grep -q focushome; then
   log "PASS can be set as default digital assistant"

@@ -22,7 +22,9 @@ object Apps {
     /** Launchers, ours included. Time spent in them is not counted as phone use. */
     fun homePackages(ctx: Context): Set<String> {
         val intent = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME)
+        // Settings declares a fallback home screen with a negative priority; it is not a launcher.
         return ctx.packageManager.queryIntentActivities(intent, 0)
+            .filter { it.priority >= 0 }
             .map { it.activityInfo.packageName }
             .toSet() + ctx.packageName
     }
