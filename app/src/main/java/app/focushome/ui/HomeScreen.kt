@@ -147,9 +147,12 @@ private fun Clock() {
 private fun FocusCard(focus: String, onSet: (String) -> Unit) {
     var editing by remember(focus) { mutableStateOf(focus.isEmpty()) }
     var text by remember(focus) { mutableStateOf(focus) }
+    // Shown straight away, before the save comes back, so the line never flashes empty.
+    var shown by remember(focus) { mutableStateOf(focus) }
     val submit: () -> Unit = {
         if (text.isNotBlank()) {
-            onSet(text.trim())
+            shown = text.trim()
+            onSet(shown)
             editing = false
         }
     }
@@ -167,7 +170,7 @@ private fun FocusCard(focus: String, onSet: (String) -> Unit) {
     } else {
         Text("Focus today", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
         Text(
-            focus,
+            shown,
             style = MaterialTheme.typography.headlineSmall,
             modifier = Modifier.combinedClickable(onClick = {}, onLongClick = { editing = true }),
         )

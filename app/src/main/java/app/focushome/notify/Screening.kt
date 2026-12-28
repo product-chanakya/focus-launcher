@@ -1,5 +1,6 @@
 package app.focushome.notify
 
+import android.annotation.SuppressLint
 import android.app.Notification
 import app.focushome.data.FocusSettings
 
@@ -7,6 +8,7 @@ import app.focushome.data.FocusSettings
  * Decides whether a notification is held for the digest. No Android calls, so it is unit tested.
  * Calls, alarms, reminders, ongoing notifications, group summaries and one-time codes always come through.
  */
+@SuppressLint("InlinedApi") // Category names are plain strings; older Android just never sends the newer ones.
 object Screening {
     data class Note(
         val pkg: String,

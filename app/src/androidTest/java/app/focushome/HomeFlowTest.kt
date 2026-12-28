@@ -45,9 +45,9 @@ class HomeFlowTest {
         rule.onNode(hasSetTextAction()).performTextInput("Ship the launcher")
         rule.onNodeWithText("Set focus").performClick()
         waitText("Focus today")
-        rule.onNodeWithText("Ship the launcher").assertExists()
-        val saved = runBlocking { Shell.app.prefs.settings.first() }
-        assertEquals("Ship the launcher", saved.focusLine)
+        waitText("Ship the launcher")
+        val saved = Shell.waitFor { runBlocking { Shell.app.prefs.settings.first() }.focusLine == "Ship the launcher" }
+        assertTrue("Focus line was not saved", saved)
     }
 
     @Test fun usageAccessShowsBudgetBar() {
