@@ -24,27 +24,6 @@ class FocusNotificationListener : NotificationListenerService() {
 
     @Volatile private var settings = FocusSettings()
 
-    private val alwaysThroughCategories = setOf(
-        Notification.CATEGORY_CALL,
-        Notification.CATEGORY_ALARM,
-        Notification.CATEGORY_REMINDER,
-        Notification.CATEGORY_EVENT,
-        Notification.CATEGORY_NAVIGATION,
-        Notification.CATEGORY_TRANSPORT,
-        Notification.CATEGORY_STOPWATCH,
-        Notification.CATEGORY_PROGRESS,
-        Notification.CATEGORY_SYSTEM,
-    )
-    private val alwaysThroughPackages = setOf(
-        "android",
-        "com.android.systemui",
-        "com.android.phone",
-        "com.android.server.telecom",
-        "com.android.dialer",
-        "com.google.android.dialer",
-    )
-    private val codePattern = Regex("""(otp|code|verification|verify|passcode)\D{0,20}\d{4,8}|\d{4,8}\D{0,20}(otp|code)""", RegexOption.IGNORE_CASE)
-
     override fun onListenerConnected() {
         val app = application as FocusApp
         watchJob?.cancel()
@@ -62,20 +41,20 @@ class FocusNotificationListener : NotificationListenerService() {
 
     override fun onNotificationPosted(sbn: StatusBarNotification) {
         val s = settings
-        if (!s.screening) return
-        val pkg = sbn.packageName
-        if (pkg == packageName || pkg in alwaysThroughPackages || pkg in s.vipApps) return
-        if (sbn.isOngoing || !sbn.isClearable) return
-
         val n = sbn.notification
-        if (n.category?.let { it in alwaysThroughCategories } == true) return
-        // Leave group summaries alone; holding one can also remove a VIP message inside it.
-        if (n.flags and Notification.FLAG_GROUP_SUMMARY != 0) return
-
         val title = n.extras.getCharSequence(Notification.EXTRA_TITLE)?.toString().orEmpty()
         val text = n.extras.getCharSequence(Notification.EXTRA_TEXT)?.toString().orEmpty()
-        if (s.vipPeople.any { title.contains(it, ignoreCase = true) }) return
-        if (codePattern.containsMatchIn("$title $text")) return
+        val note = Screening.Note(
+            pkg = sbn.packageName,
+            ongoing = sbn.isOngoing,
+            clearable = sbn.isClearable,
+            category = n.category,
+            groupSummary = n.flags and Notification.FLAG_GROUP_SUMMARY != 0,
+            title = title,
+            text = text,
+        )
+        if (!Screening.shouldHold(note, packageName, s)) return
+        val pkg = sbn.packageName
 
         cancelNotification(sbn.key)
         n.contentIntent?.let { HeldIntents.put(sbn.key, it) }

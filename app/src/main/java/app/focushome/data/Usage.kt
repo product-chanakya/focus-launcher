@@ -29,8 +29,6 @@ data class DayUsage(
 }
 
 object Usage {
-    private const val HOUR_MS = 3_600_000L
-
     fun hasAccess(ctx: Context): Boolean {
         val ops = ctx.getSystemService(AppOpsManager::class.java)
         val mode = ops.unsafeCheckOpNoThrow(
@@ -61,73 +59,19 @@ object Usage {
 
         val usm = ctx.getSystemService(UsageStatsManager::class.java)
         val events = usm.queryEvents(start, end)
-        val event = UsageEvents.Event()
-
-        val ms = HashMap<String, Long>()
-        val opens = HashMap<String, Int>()
-        val byHour = LongArray(24)
-        var unlocks = 0
-        var current: String? = null
-        var since = 0L
-        var lastPkg: String? = null
-        var lastClose = 0L
-
-        fun close(at: Long) {
-            val pkg = current ?: return
-            if (pkg !in excluded && at > since) {
-                ms[pkg] = (ms[pkg] ?: 0L) + (at - since)
-                addToHours(byHour, since, at, start)
+        val raw = UsageEvents.Event()
+        val stream = generateSequence {
+            if (!events.hasNextEvent()) return@generateSequence null
+            events.getNextEvent(raw)
+            val kind = when (raw.eventType) {
+                UsageEvents.Event.ACTIVITY_RESUMED -> UsageCalc.Kind.RESUMED
+                UsageEvents.Event.ACTIVITY_PAUSED, UsageEvents.Event.ACTIVITY_STOPPED -> UsageCalc.Kind.PAUSED
+                UsageEvents.Event.SCREEN_NON_INTERACTIVE -> UsageCalc.Kind.SCREEN_OFF
+                UsageEvents.Event.KEYGUARD_HIDDEN -> UsageCalc.Kind.UNLOCK
+                else -> UsageCalc.Kind.OTHER
             }
-            lastPkg = pkg
-            lastClose = at
-            current = null
+            UsageCalc.Ev(kind, raw.packageName.orEmpty(), raw.timeStamp)
         }
-
-        while (events.hasNextEvent()) {
-            events.getNextEvent(event)
-            val ts = event.timeStamp
-            when (event.eventType) {
-                UsageEvents.Event.ACTIVITY_RESUMED -> {
-                    val pkg = event.packageName
-                    if (current != pkg) {
-                        close(ts)
-                        // Moving between screens of one app is not a new open.
-                        val newOpen = pkg != lastPkg || ts - lastClose > 30_000L
-                        if (newOpen && pkg !in excluded) opens[pkg] = (opens[pkg] ?: 0) + 1
-                        current = pkg
-                        since = ts
-                    }
-                }
-                UsageEvents.Event.ACTIVITY_PAUSED,
-                UsageEvents.Event.ACTIVITY_STOPPED -> if (event.packageName == current) close(ts)
-                UsageEvents.Event.SCREEN_NON_INTERACTIVE -> close(ts)
-                UsageEvents.Event.KEYGUARD_HIDDEN -> unlocks++
-            }
-        }
-        close(end)
-
-        val apps = (ms.keys + opens.keys).map { pkg ->
-            AppUsage(pkg, ((ms[pkg] ?: 0L) / 60_000L).toInt(), opens[pkg] ?: 0)
-        }.filter { it.minutes > 0 || it.opens > 0 }
-            .sortedWith(compareByDescending<AppUsage> { it.minutes }.thenByDescending { it.opens })
-
-        return DayUsage(
-            date = date,
-            totalMinutes = (ms.values.sum() / 60_000L).toInt(),
-            unlocks = unlocks,
-            apps = apps,
-            minutesByHour = byHour.map { (it / 60_000L).toInt() },
-        )
-    }
-
-    private fun addToHours(byHour: LongArray, from: Long, to: Long, dayStart: Long) {
-        var a = from
-        while (a < to) {
-            val hour = ((a - dayStart) / HOUR_MS).toInt()
-            if (hour !in 0..23) return
-            val b = minOf(to, dayStart + (hour + 1) * HOUR_MS)
-            byHour[hour] += b - a
-            a = b
-        }
+        return UsageCalc.compute(date, start, end, stream, excluded)
     }
 }

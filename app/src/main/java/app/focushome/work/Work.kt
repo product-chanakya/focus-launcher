@@ -62,18 +62,22 @@ class DigestWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
 }
 
 object Digest {
-    /** WorkManager timing is approximate; OxygenOS battery rules can delay it further. */
-    fun scheduleNext(ctx: Context, times: List<Int>, policy: ExistingWorkPolicy) {
-        val sorted = times.sorted().ifEmpty { listOf(13 * 60, 19 * 60) }
-        val now = LocalDateTime.now()
+    /** The next digest time strictly after [now]. Times are minutes after midnight. */
+    fun nextTime(now: LocalDateTime, times: List<Int>): LocalDateTime {
+        val sorted = times.filter { it in 0 until 24 * 60 }.sorted().ifEmpty { listOf(13 * 60, 19 * 60) }
         val nowMinute = now.hour * 60 + now.minute
         val next = sorted.firstOrNull { it > nowMinute }
-        val target = if (next != null) {
+        return if (next != null) {
             now.toLocalDate().atStartOfDay().plusMinutes(next.toLong())
         } else {
             now.toLocalDate().plusDays(1).atStartOfDay().plusMinutes(sorted.first().toLong())
         }
-        val delay = Duration.between(now, target).toMillis().coerceAtLeast(60_000L)
+    }
+
+    /** WorkManager timing is approximate; OxygenOS battery rules can delay it further. */
+    fun scheduleNext(ctx: Context, times: List<Int>, policy: ExistingWorkPolicy) {
+        val now = LocalDateTime.now()
+        val delay = Duration.between(now, nextTime(now, times)).toMillis().coerceAtLeast(60_000L)
         val request = OneTimeWorkRequestBuilder<DigestWorker>()
             .setInitialDelay(delay, TimeUnit.MILLISECONDS)
             .build()

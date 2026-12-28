@@ -26,6 +26,12 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.time.LocalDate
 
+/** 5 seconds normally, 15 once the app is past its daily limit. */
+object PauseRules {
+    fun isOver(usedMinutes: Int, limitMinutes: Int) = usedMinutes >= limitMinutes
+    fun waitSeconds(usedMinutes: Int, limitMinutes: Int) = if (isOver(usedMinutes, limitMinutes)) 15 else 5
+}
+
 /** Shown before a watched app opens: 5 seconds normally, 15 once it is past its daily limit. */
 class PauseActivity : ComponentActivity() {
     companion object {
@@ -59,13 +65,13 @@ class PauseActivity : ComponentActivity() {
                         Box(Modifier.fillMaxSize())
                     } else {
                         val limit = s.watched[pkg] ?: 30
-                        val over = used >= limit
+                        val over = PauseRules.isOver(used, limit)
                         PauseScreen(
                             label = label,
                             usedMinutes = used,
                             limitMinutes = limit,
                             focus = if (s.focusDate == todayKey) s.focusLine else "",
-                            waitSeconds = if (over) 15 else 5,
+                            waitSeconds = PauseRules.waitSeconds(used, limit),
                             onOpen = {
                                 log(app, pkg, opened = true, over = over)
                                 Apps.open(this@PauseActivity, pkg)

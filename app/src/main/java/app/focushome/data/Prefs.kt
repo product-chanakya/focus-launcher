@@ -56,31 +56,50 @@ class Prefs(private val context: Context) {
         focusLine = p[K.focusLine] ?: "",
         focusDate = p[K.focusDate] ?: "",
         budgetMinutes = p[K.budget] ?: 180,
-        watched = list(p[K.watched]).filter { it.contains("=") }.associate {
-            val (pkg, limit) = it.split("=", limit = 2)
-            pkg to (limit.toIntOrNull() ?: 30)
-        },
-        pinned = list(p[K.pinned]),
-        vipApps = list(p[K.vipApps]).toSet(),
-        vipPeople = list(p[K.vipPeople]).toSet(),
+        watched = Codec.decodeWatched(p[K.watched]),
+        pinned = Codec.list(p[K.pinned]),
+        vipApps = Codec.list(p[K.vipApps]).toSet(),
+        vipPeople = Codec.list(p[K.vipPeople]).toSet(),
         screening = p[K.screening] ?: false,
-        digestTimes = list(p[K.digestTimes]).mapNotNull { it.toIntOrNull() }.ifEmpty { listOf(13 * 60, 19 * 60) },
-        assistants = list(p[K.assistants]),
+        digestTimes = Codec.decodeTimes(p[K.digestTimes]),
+        assistants = Codec.list(p[K.assistants]),
     )
 
     private fun encode(s: FocusSettings, p: MutablePreferences) {
         p[K.focusLine] = s.focusLine
         p[K.focusDate] = s.focusDate
         p[K.budget] = s.budgetMinutes
-        p[K.watched] = s.watched.entries.joinToString(";") { "${it.key}=${it.value}" }
-        p[K.pinned] = s.pinned.joinToString(";")
-        p[K.vipApps] = s.vipApps.joinToString(";")
-        p[K.vipPeople] = s.vipPeople.joinToString(";")
+        p[K.watched] = Codec.encodeWatched(s.watched)
+        p[K.pinned] = Codec.join(s.pinned)
+        p[K.vipApps] = Codec.join(s.vipApps)
+        p[K.vipPeople] = Codec.join(s.vipPeople)
         p[K.screening] = s.screening
-        p[K.digestTimes] = s.digestTimes.joinToString(";")
-        p[K.assistants] = s.assistants.joinToString(";")
+        p[K.digestTimes] = Codec.join(s.digestTimes.map { it.toString() })
+        p[K.assistants] = Codec.join(s.assistants)
     }
+}
 
-    private fun list(value: String?): List<String> =
+/** How lists are stored as one string. Pure, so it can be unit tested. */
+object Codec {
+    val defaultDigestTimes = listOf(13 * 60, 19 * 60)
+
+    fun list(value: String?): List<String> =
         value.orEmpty().split(";").map { it.trim() }.filter { it.isNotEmpty() }
+
+    /** ";" separates items, so it is dropped from names (a VIP name with ";" in it would split). */
+    fun join(items: Iterable<String>): String =
+        items.map { it.replace(";", " ").trim() }.filter { it.isNotEmpty() }.joinToString(";")
+
+    fun encodeWatched(watched: Map<String, Int>): String =
+        join(watched.entries.map { "${it.key}=${it.value}" })
+
+    fun decodeWatched(value: String?): Map<String, Int> =
+        list(value).filter { it.contains("=") }.associate {
+            val (pkg, limit) = it.split("=", limit = 2)
+            pkg to (limit.toIntOrNull() ?: 30)
+        }
+
+    fun decodeTimes(value: String?): List<Int> =
+        list(value).mapNotNull { it.toIntOrNull() }.filter { it in 0 until 24 * 60 }
+            .distinct().sorted().ifEmpty { defaultDigestTimes }
 }
