@@ -42,7 +42,7 @@ object Screening {
     )
 
     private val codePattern = Regex(
-        """(otp|code|verification|verify|passcode)\D{0,20}\d{4,8}|\d{4,8}\D{0,20}(otp|code)""",
+        """(otp|code|verification|verify|passcode)\D{0,30}\d{4,8}|\d{4,8}\D{0,30}(otp|code|verification)""",
         RegexOption.IGNORE_CASE,
     )
 
