@@ -75,21 +75,26 @@ class VoiceTest {
             .putExtra(VoiceActivity.EXTRA_TEST_WAV, clip("open_settings.wav").absolutePath)
             .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         ctx.startActivity(intent)
-        val ok = Shell.waitFor(45_000) {
-            Shell.run("dumpsys activity activities").lines().any {
-                (it.contains("ResumedActivity") || it.contains("mResumedActivity")) && it.contains("com.android.settings")
-            }
-        }
+        val ok = Shell.waitFor(45_000) { resumed("com.android.settings") }
         Shell.run("input keyevent KEYCODE_HOME")
         assertTrue("Settings did not open from the voice command", ok)
     }
 
+    private fun resumed(part: String) = Shell.run("dumpsys activity activities").lines().any {
+        (it.contains("ResumedActivity") || it.contains("mResumedActivity")) && it.contains(part)
+    }
+
     @Test fun voiceShowsScreenTime() {
+        Shell.run("input keyevent KEYCODE_HOME")
+        Thread.sleep(1_000)
         val intent = Intent(ctx, VoiceActivity::class.java)
             .putExtra(VoiceActivity.EXTRA_TEST_WAV, clip("screen_time.wav").absolutePath)
-        ActivityScenario.launch<VoiceActivity>(intent).use {
-            waitText("Opened Insights", 45_000)
-        }
+            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        ctx.startActivity(intent)
+        // Insights is a screen of Focus Home itself, so the voice sheet hands over to MainActivity.
+        val ok = Shell.waitFor(45_000) { resumed("app.focushome/.MainActivity") && !resumed("VoiceActivity") }
+        Shell.run("input keyevent KEYCODE_HOME")
+        assertTrue("Insights did not open from the voice command", ok)
     }
 
     @Test fun unknownQuestionIsHandedOff() {

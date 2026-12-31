@@ -34,7 +34,7 @@ log "assistant holders: $holders"
 if echo "$holders" | grep -q focushome; then
   log "PASS can be set as default digital assistant"
   adb shell input keyevent KEYCODE_ASSIST; shot 04-assist-key
-  resumed | grep -q AssistPicker && log "PASS assist key opens the picker" || log "INFO assist key: $(resumed)"
+  resumed | grep -q VoiceActivity && log "PASS assist key opens voice" || log "INFO assist key: $(resumed)"
 else
   log "INFO not accepted as default digital assistant on this emulator"
 fi
