@@ -55,3 +55,11 @@ Command line alternative: `./gradlew assembleDebug`, then
 - `notify/FocusNotificationListener.kt` lets VIPs through and holds the rest.
 - `work/Work.kt` the 6-hourly usage save, the digest job and its notification.
 - `ui/` the screens, in Jetpack Compose.
+
+## Voice commands (v0.2)
+
+Tap **Voice** on the home screen, or press the assistant button once Focus Home is the default digital assistant. Speech is turned into text on the phone by [tinyasr](https://github.com/dkaraush/tinyasr) (Apache 2.0). The English model (about 35 MB) downloads once on first use; after that nothing you say leaves the phone. Voice only does things; it does not talk back.
+
+Commands: open an app, call / text / WhatsApp a contact, set a timer, set an alarm, torch on/off, screening on/off, set today's focus, show screen time / all apps / digest / setup, search, navigate to a place, play something, go home. Anything else is offered to Gemini, Claude or a web search.
+
+The GitHub build compiles tinyasr for arm64 and x86_64 with `.github/scripts/build-tinyasr.sh`. To build on your own computer, run that script first (needs Rust and the Android NDK).
