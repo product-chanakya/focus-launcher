@@ -23,7 +23,13 @@ android {
     }
 
     // The NDK the GitHub build machine has. Elsewhere, the default from the Android SDK.
-    System.getenv("ANDROID_NDK_LATEST_HOME")?.let { ndkPath = it }
+    System.getenv("ANDROID_NDK_LATEST_HOME")?.let { home ->
+        ndkPath = home
+        file("$home/source.properties").readLines()
+            .firstOrNull { it.startsWith("Pkg.Revision") }
+            ?.substringAfter("=")?.trim()
+            ?.let { ndkVersion = it }
+    }
 
     externalNativeBuild {
         cmake {
