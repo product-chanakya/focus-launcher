@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="app.focushome.ScreeningTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-31T04:28:24" hostname="runnervmee2he" time="0.016">
+  <properties/>
+  <testcase name="callsAndAlarmsComeThrough" classname="app.focushome.ScreeningTest" time="0.007"/>
+  <testcase name="oneTimeCodesComeThrough" classname="app.focushome.ScreeningTest" time="0.003"/>
+  <testcase name="blankVipNameMatchesNobody" classname="app.focushome.ScreeningTest" time="0.0"/>
+  <testcase name="ownNotificationsComeThrough" classname="app.focushome.ScreeningTest" time="0.0"/>
+  <testcase name="groupSummaryComesThrough" classname="app.focushome.ScreeningTest" time="0.0"/>
+  <testcase name="messagesCategoryIsHeld" classname="app.focushome.ScreeningTest" time="0.0"/>
+  <testcase name="vipPersonComesThrough" classname="app.focushome.ScreeningTest" time="0.001"/>
+  <testcase name="vipAppComesThrough" classname="app.focushome.ScreeningTest" time="0.0"/>
+  <testcase name="nothingHeldWhenScreeningOff" classname="app.focushome.ScreeningTest" time="0.002"/>
+  <testcase name="ongoingAndStickyComeThrough" classname="app.focushome.ScreeningTest" time="0.001"/>
+  <testcase name="dialerComesThrough" classname="app.focushome.ScreeningTest" time="0.0"/>
+  <testcase name="ordinaryNotificationIsHeld" classname="app.focushome.ScreeningTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,236 @@
+12-31 04:34:22.580  4015  4166 I TestRunner: started: pauseScreenShowsAndLogsTurningBack(app.focushome.ServicesTest)
+12-31 04:34:22.583  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-31 04:34:22.622   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b42f0
+12-31 04:34:22.623   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4290
+12-31 04:34:22.624   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4410
+12-31 04:34:22.624   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4290
+12-31 04:34:22.630  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-31 04:34:22.630  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=-1 fieldName=null extras=null}, false)
+12-31 04:34:22.630  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-31 04:34:22.630  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-31 04:34:22.663  4015  4166 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@ec59247]
+12-31 04:34:22.684  1613  2041 I AiAiTextClassifier: [TcLibModelManagerImpl]: downloadNewModelRecursively: packSet downloaded successfully: https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip
+12-31 04:34:22.688  1613  2041 I AiAiTextClassifier: [TcLibModelManagerImpl]: downloadNewModelRecursively: packSet downloaded successfully: https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip
+12-31 04:34:22.688  1613  2041 I AiAiTextClassifier: [TcLibModelManagerImpl]: downloadNewModelRecursively: packSet downloaded successfully: https://gstatic.com/matchmaker/tclib_models/annotator/v803/en-us/superpacks_manifest.zip
+12-31 04:34:22.689  1613  2041 I AiAiTextClassifier: [KnowledgeGraphCollectionsTableDownloaderImpl] reading KnowledgeGraphCollectionsTable from path /data/user/0/com.google.android.as/files/superpacks/kg_collections_table/collections_table_main_21980965fbd997111d89f86c16e9e090/collections_table.
+12-31 04:34:22.790  3273  4979 V AlarmClock: AppSearchController: Put 2 documents in the alarms namespace
+12-31 04:34:22.796  3326  3386 I RcsClientLib: com.google.android.rcs.client.profile.RcsProfileService connected
+12-31 04:34:22.796  3326  3386 I BugleRcs: com.google.android.rcs.client.profile.RcsProfileService RCS service connected
+12-31 04:34:22.799  1110  1110 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START pkg=com.google.android.gms }
+12-31 04:34:22.809   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b09f0
+12-31 04:34:22.809   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b3990
+12-31 04:34:22.863  1705  1705 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-31 04:34:22.867   482  1103 W InputManager-JNI: Input channel object '257f95c app.focushome.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-31 04:34:22.868   482  1682 W system_server: Long monitor contention with owner binder:482_A (1103) at void com.android.server.job.JobSchedulerService.onControllerStateChanged(android.util.ArraySet)(JobSchedulerService.java:2047) waiters=0 in int com.android.server.job.JobSchedulerService.scheduleAsPackage(android.app.job.JobInfo, android.app.job.JobWorkItem, int, java.lang.String, int, java.lang.String) for 416ms
+12-31 04:34:22.876   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b45f0
+12-31 04:34:22.876   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4e30
+12-31 04:34:22.876   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4e30
+12-31 04:34:22.911   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b3030
+12-31 04:34:22.911   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4530
+12-31 04:34:22.938  4015  4166 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-31 04:34:23.023   324   324 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-31 04:34:23.058  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.pause.PauseActivity@ab19b37 in: PRE_ON_CREATE
+12-31 04:34:23.058  4015  4015 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-31 04:34:23.067  1613  4998 I tflite  : Initialized TensorFlow Lite runtime.
+12-31 04:34:23.068   822   868 D SplashScreenView: Build android.window.SplashScreenView{8acf4f6 V.E...... ......ID 0,0-0,0}
+12-31 04:34:23.068   822   868 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-31 04:34:23.068   822   868 D SplashScreenView: Branding: view: android.view.View{8b70f7 G.ED..... ......I. 0,0-0,0 #10204dc android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-31 04:34:23.069   822   877 W Parcel  : Expecting binder but got null!
+12-31 04:34:23.186   482  2309 W system_server: Long monitor contention with owner binder:482_16 (2252) at boolean com.android.server.job.JobServiceContext.executeRunnableJob(com.android.server.job.controllers.JobStatus, int)(JobServiceContext.java:382) waiters=0 in android.app.job.JobInfo com.android.server.job.JobSchedulerService.getPendingJob(int, int) for 217ms
+12-31 04:34:23.187   482   482 W system_server: Long monitor contention with owner binder:482_16 (2252) at boolean com.android.server.job.JobServiceContext.executeRunnableJob(com.android.server.job.controllers.JobStatus, int)(JobServiceContext.java:382) waiters=1 in void com.android.server.job.JobSchedulerService$JobHandler.handleMessage(android.os.Message) for 205ms
+12-31 04:34:23.270  1613  2041 I AiAiTextClassifier: [TcLibModelManagerImpl]: updateModelsInTextClassifierLib: Done executing updateModels() from path: /data/user/0/com.google.android.as/files/superpacks/text-classifier-langid/tc_model_436dc3fd14049b93d75788a8c0cc8eea/model.smfb.
+12-31 04:34:23.270  1613  2041 I AiAiTextClassifier: [TcLibModelManagerImpl]: updateModelsInTextClassifierLib: Done executing updateModels() from path: /data/user/0/com.google.android.as/files/superpacks/text-classifier-actions/tc_model_e202592534082c01f9642f709a627dd9/en.model.
+12-31 04:34:23.270  1613  2041 I AiAiTextClassifier: [TcLibModelManagerImpl]: updateModelsInTextClassifierLib: Done executing updateModels() from path: /data/user/0/com.google.android.as/files/superpacks/text-classifier-annotator/tc_model_19e9928974f9d8742ad3b10f52373dea/en.fb.
+12-31 04:34:23.304  4492  4514 W .focushome.test: Cleared Reference was only reachable from finalizer (only reported once)
+12-31 04:34:23.327   482   482 W system_server: Long monitor contention with owner binder:482_8 (1076) at boolean com.android.server.job.JobServiceContext.executeRunnableJob(com.android.server.job.controllers.JobStatus, int)(JobServiceContext.java:382) waiters=0 in void com.android.server.job.controllers.DeviceIdleJobsController$1.onReceive(android.content.Context, android.content.Intent) for 107ms
+12-31 04:34:23.337   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b08d0
+12-31 04:34:23.349   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b3090
+12-31 04:34:23.351  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.pause.PauseActivity@ab19b37 in: CREATED
+12-31 04:34:23.352  4015  4015 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=app.focushome.pause.PauseActivity@ab19b37
+12-31 04:34:23.353   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b08d0
+12-31 04:34:23.354  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.pause.PauseActivity@ab19b37 in: STARTED
+12-31 04:34:23.354   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b3090
+12-31 04:34:23.356  4015  4015 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=app.focushome.pause.PauseActivity@ab19b37
+12-31 04:34:23.363  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.pause.PauseActivity@ab19b37 in: RESUMED
+12-31 04:34:23.368  4015  4015 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=app.focushome.pause.PauseActivity@ab19b37
+12-31 04:34:23.372  4015  4233 W Parcel  : Expecting binder but got null!
+12-31 04:34:23.410   482   569 I system_server: NativeAlloc concurrent copying GC freed 349761(14MB) AllocSpace objects, 7(164KB) LOS objects, 50% free, 23MB/46MB, paused 70us,787us total 1.177s
+12-31 04:34:23.413  3273  4979 V AlarmClock: AppSearchController: Put 1 document in the stopwatches namespace
+12-31 04:34:23.447  4015  4015 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-31 04:34:23.458  3326  3391 I BugleRcsEngine: [56] bgrh.b: Deleted transfers file: false
+12-31 04:34:23.459  3326  3391 I RcsProvisioning: Failed to read config: no config found /data/user/0/com.google.android.apps.messaging/files/rcsconfig: open failed: ENOENT (No such file or directory)
+12-31 04:34:23.462  1489  1517 W DialerVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.VerifiedNumberProvider.lambda$getConstellationResponse$1:155 Failed to get constellation token.
+12-31 04:34:23.462  1489  1517 W DialerVerifiedNumberProvider: nkq: 5005:
+12-31 04:34:23.462  1489  1517 W DialerVerifiedNumberProvider: 	at nov.au(PG:1)
+12-31 04:34:23.462  1489  1517 W DialerVerifiedNumberProvider: 	at nnf.g(PG:2)
+12-31 04:34:23.462  1489  1517 W DialerVerifiedNumberProvider: 	at npo.a(Unknown Source:2)
+12-31 04:34:23.462  1489  1517 W DialerVerifiedNumberProvider: 	at npy.dm(PG:9)
+12-31 04:34:23.462  1489  1517 W DialerVerifiedNumberProvider: 	at ncz.onTransact(PG:4)
+12-31 04:34:23.462  1489  1517 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransactInternal(Binder.java:1285)
+12-31 04:34:23.462  1489  1517 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransact(Binder.java:1244)
+12-31 04:34:23.467   482  1857 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-31 04:34:23.481  1489  1516 W DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.lambda$syncConstellation$2:110 Constellation api request failed, status code: 5005
+12-31 04:34:23.482  1489  1515 I WM-WorkerWrapper: Worker result RETRY for Work [ id=622373ee-23b1-488e-9c38-5c96f00b8723, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker } ]
+12-31 04:34:23.505   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b2910
+12-31 04:34:23.527   482   643 W system_server: Long monitor contention with owner android.bg (586) at void com.android.server.am.AppProfiler.collectPssInBackground()(AppProfiler.java:535) waiters=0 in boolean com.android.server.am.OomAdjuster.applyOomAdjLSP(com.android.server.am.ProcessRecord, boolean, long, long, java.lang.String) for 153ms
+12-31 04:34:23.534  1012  1012 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-31 04:34:23.534  1012  1012 D MediaPlayerList: Name of package changed: com.google.android.gm
+12-31 04:34:23.536   822   822 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-31 04:34:23.586  1078  1078 W FrameTracker: Missed App frame:UNKNOWN: 10, 11982, 79695296, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:23.586  1078  1078 W FrameTracker: Missed SF frame:UNKNOWN: 10, 11982, 79695296, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:23.586  1078  1078 W FrameTracker: Missed App frame:UNKNOWN: 74, 12014, 137078541, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:23.586  1078  1078 W FrameTracker: Missed SF frame:UNKNOWN: 74, 12014, 137078541, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:23.586  1078  1078 W FrameTracker: Missing SF jank callback for vsyncId: 12080, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:23.586  1078  1078 W FrameTracker: Missed App frame:UNKNOWN: 10, 12126, 99629822, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:23.586  1078  1078 W FrameTracker: Missed SF frame:UNKNOWN: 10, 12126, 99629822, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:23.586  1078  1078 W FrameTracker: Missing SF jank callback for vsyncId: 12141, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:23.589  1078  2101 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-9 - not enough time since last trigger
+12-31 04:34:23.589   482   660 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS |
+12-31 04:34:23.614  1040  1040 D CarrierSvcBindHelper: onPackageModified: com.google.android.gm
+12-31 04:34:23.614  1040  1040 D CarrierSvcBindHelper: No carrier app for: 0
+12-31 04:34:23.649   482   906 W system_server: Long monitor contention with owner main (482) at void com.android.server.job.JobSchedulerService.onControllerStateChanged(android.util.ArraySet)(JobSchedulerService.java:2047) waiters=0 in void com.android.server.job.JobServiceContext.doJobFinished(com.android.server.job.JobServiceContext$JobCallback, int, boolean) for 165ms
+12-31 04:34:23.676  3866  5007 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-31 04:34:23.681   823   852 I PermissionControllerServiceImpl: Updating user sensitive for uid 10144
+12-31 04:34:23.690   482   643 W system_server: Long monitor contention with owner main (482) at void com.android.server.job.JobSchedulerService.onControllerStateChanged(android.util.ArraySet)(JobSchedulerService.java:2047) waiters=2 in void com.android.server.job.controllers.QuotaController$TempAllowlistTracker.onAppRemoved(int) for 123ms
+12-31 04:34:23.728  3326  3387 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of atsi@ca650a2
+12-31 04:34:23.763  1040  1040 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gm
+12-31 04:34:23.765  4015  4061 I app.focushome: Background concurrent copying GC freed 137469(5590KB) AllocSpace objects, 2(56KB) LOS objects, 49% free, 7485KB/14MB, paused 24us,12us total 262.455ms
+12-31 04:34:23.772   482   650 I RoleService: Granting default roles...
+12-31 04:34:23.820   482  1103 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-31 04:34:23.835  1110  1120 I .gms.persistent: Background young concurrent copying GC freed 141917(7906KB) AllocSpace objects, 0(0B) LOS objects, 28% free, 17MB/25MB, paused 27us,31us total 527.636ms
+12-31 04:34:23.838  3551  4247 I RemoteProvisioningService: Notify key generated ping for secLevel: 1
+12-31 04:34:23.839  3551  4247 I RemoteProvisioner: Pool status 6, 5, 0, 6
+12-31 04:34:23.839  3551  4247 I RemoteProvisioningService: Pool status.
+12-31 04:34:23.839  3551  4247 I RemoteProvisioningService: Total: 6
+12-31 04:34:23.839  3551  4247 I RemoteProvisioningService: Attested: 6
+12-31 04:34:23.839  3551  4247 I RemoteProvisioningService: Unassigned: 5
+12-31 04:34:23.839  3551  4247 I RemoteProvisioningService: Expiring: 0
+12-31 04:34:23.839  3551  4247 I RemoteProvisioningService.KeyPoolStats: Sufficient keys are available, no CSR needed.
+12-31 04:34:23.839  3551  4247 I RemoteProvisioningService: No provisioning needed.
+12-31 04:34:23.845  4015  4015 W OnBackInvokedCallback: OnBackInvokedCallback is not enabled for the application.
+12-31 04:34:23.845  4015  4015 W OnBackInvokedCallback: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-31 04:34:23.867   823   990 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-31 04:34:23.868   482   576 W ziparchive: Unable to open '/data/app/~~V5tMYVpU_PbhjIyRQ4CxHw==/app.focushome-_KPmdit9nQYCpAcXL0vvRQ==/base.dm': No such file or directory
+12-31 04:34:23.868   482   576 I ActivityTaskManager: Displayed app.focushome/.pause.PauseActivity: +895ms
+12-31 04:34:23.872  1110  4866 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService started execution. cause:5 exec_start_elapsed_seconds: 79 [CONTEXT service_id=218 ]
+12-31 04:34:23.881  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-31 04:34:23.882  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-31 04:34:23.882  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.focushome fieldId=-1 fieldName=null extras=null}, false)
+12-31 04:34:23.882  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-31 04:34:23.888  1330  1400 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-31 04:34:23.891  1613  1998 I AiAiEcho: Predicting[0]:
+12-31 04:34:23.891  1613  1998 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-31 04:34:23.891  1613  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-31 04:34:23.891  1613  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-31 04:34:23.905  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-31 04:34:23.916   482  2314 W InputManager-JNI: Input channel object 'db0e461 Splash Screen app.focushome (client)' was disposed without first being removed with the input manager!
+12-31 04:34:23.940   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b3030
+12-31 04:34:23.964   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4cb0
+12-31 04:34:23.972   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4e30
+12-31 04:34:23.972   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4cb0
+12-31 04:34:23.972   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b3030
+12-31 04:34:23.972   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b2130
+12-31 04:34:23.972   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4e30
+12-31 04:34:23.980   283  5016 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10120 0}
+12-31 04:34:23.982  2944  3007 D TrafficStats: tagSocket(110) with statsTag=0x1809, statsUid=-1
+12-31 04:34:23.982  1705  2739 I PBSessionCacheImpl: Deleted sessionId[7500467993045952] from persistence.
+12-31 04:34:23.996  2944  3007 D TrafficStats: tagSocket(110) with statsTag=0x1809, statsUid=-1
+12-31 04:34:24.021  1078  2076 D OneSearchSuggestProvider: Shut down the binder channel
+12-31 04:34:24.023  1078  2872 I s.nexuslauncher: oneway function results for code 2 on binder at 0x7118f85f58f0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-31 04:34:24.025   482  1103 W system_server: Long monitor contention with owner binder:482_10 (1977) at int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, int, java.lang.String, boolean, int, java.lang.String, java.lang.String, int)(ActivityManagerService.java:12764) waiters=0 in int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, int, java.lang.String, boolean, int, java.lang.String, java.lang.String, int) for 154ms
+12-31 04:34:24.027   482  1531 W system_server: Long monitor contention with owner binder:482_10 (1977) at int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, int, java.lang.String, boolean, int, java.lang.String, java.lang.String, int)(ActivityManagerService.java:12764) waiters=2 in void com.android.server.am.ActivityManagerService.serviceDoneExecuting(android.os.IBinder, int, int, int) for 111ms
+12-31 04:34:24.035  1705  2510 W SearchServiceCore: Abort, client detached.
+12-31 04:34:24.040   324   324 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-31 04:34:24.042   482   906 W system_server: Long monitor contention with owner binder:482_10 (1977) at int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, int, java.lang.String, boolean, int, java.lang.String, java.lang.String, int)(ActivityManagerService.java:12764) waiters=4 in android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int) for 124ms
+12-31 04:34:24.053  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.pause.PauseActivity@ab19b37 in: PAUSED
+12-31 04:34:24.054  4015  4015 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=app.focushome.pause.PauseActivity@ab19b37
+12-31 04:34:24.054   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b3750
+12-31 04:34:24.055  1705  2510 W SearchServiceCore: Abort, client detached.
+12-31 04:34:24.055  1705  2510 W SearchServiceCore: Abort, client detached.
+12-31 04:34:24.057   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b38d0
+12-31 04:34:24.059  1705  2510 W SearchServiceCore: Abort, client detached.
+12-31 04:34:24.059  1705  2510 W SearchServiceCore: Abort, client detached.
+12-31 04:34:24.078  2944  3007 D TrafficStats: tagSocket(110) with statsTag=0x1809, statsUid=-1
+12-31 04:34:24.120   482  1638 W AppSearchIcing: icing-search-engine.cc:217: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-31 04:34:24.122  2095  2095 W iss     : [Gmail] ExchangeUpgradeReceiver: ExchangeUpgradeReceiver: action=android.intent.action.BOOT_COMPLETED data=null [CONTEXT android_log_tag="EasBundling" ]
+12-31 04:34:24.124  1078  2076 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=Q0{delegate=L0{logId=33, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=y1.J@85a1116
+12-31 04:34:24.130  2095  2095 W iss     : [Gmail] ExchangeUpgradeUtils: ExchangeUpgradeUtils: isExchangeLegacy=false [CONTEXT android_log_tag="EasBundling" ]
+12-31 04:34:24.207  1613  1998 I AiAiEcho: Predicting[0]:
+12-31 04:34:24.208  1613  1998 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-31 04:34:24.208  1705  1705 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-31 04:34:24.215  1613  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-31 04:34:24.219  1110  4703 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-31 04:34:24.227  1613  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-31 04:34:24.307   287   287 I Zygote  : Process 2095 exited due to signal 9 (Killed)
+12-31 04:34:24.349   305   362 I RanchuHwc: validateDisplay: layer 65 CompositionType 1, fallback to client
+12-31 04:34:24.363  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-31 04:34:24.364  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-31 04:34:24.364  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=-1 fieldName=null extras=null}, false)
+12-31 04:34:24.364  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-31 04:34:24.364  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-31 04:34:24.379   482   589 I libprocessgroup: Successfully killed process cgroup uid 10144 pid 2095 in 135ms
+12-31 04:34:24.398   482   586 E system_server: No package ID 7f found for ID 0x7f0805a7.
+12-31 04:34:24.398   482   586 E system_server: No package ID 7f found for ID 0x7f150421.
+12-31 04:34:24.506  1613  1613 I AiAi    : onTrimMemory() with level 10
+12-31 04:34:24.518   482  2313 W system_server: Long monitor contention with owner PackageManager (610) at android.app.ApplicationExitInfo com.android.server.am.AppExitInfoTracker.obtainRawRecord(com.android.server.am.ProcessRecord, long)(AppExitInfoTracker.java:1013) waiters=0 in boolean com.android.server.am.ActivityManagerService.isUidActive(int, java.lang.String) for 284ms
+12-31 04:34:24.528   482   579 W system_server: Long monitor contention with owner PackageManager (610) at int com.android.server.am.ActivityManagerService$LocalService.broadcastIntent(android.content.Intent, android.content.IIntentReceiver, java.lang.String[], boolean, int, int[], android.os.Bundle)(ActivityManagerService.java:17133) waiters=4 in void com.android.server.am.ActivityManagerService.trimApplications(boolean, java.lang.String) for 290ms
+12-31 04:34:24.547   482  1531 W system_server: Long monitor contention with owner PackageManager (610) at int com.android.server.am.ActivityManagerService$LocalService.broadcastIntent(android.content.Intent, android.content.IIntentReceiver, java.lang.String[], boolean, int, int[], android.os.Bundle)(ActivityManagerService.java:17133) waiters=6 in android.content.Intent com.android.server.am.ActivityManagerService.registerReceiverWithFeature(android.app.IApplicationThread, java.lang.String, java.lang.String, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int) for 285ms
+12-31 04:34:24.554  1541  1541 I AppBase : AppBase.onTrimMemory():497 onTrimMemory(): 10
+12-31 04:34:24.554  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.onTrimMemory():4406 onTrimMemory(): 10
+12-31 04:34:24.589   482   482 W system_server: Long monitor contention with owner binder:482_F (1857) at void com.android.server.job.controllers.QuotaController$Timer.stopTrackingJob(com.android.server.job.controllers.JobStatus)(QuotaController.java:2173) waiters=0 in void com.android.server.job.JobSchedulerService$JobHandler.handleMessage(android.os.Message) for 337ms
+12-31 04:34:24.623   822   868 D SplashScreenView: Build android.window.SplashScreenView{62a8d01 V.E...... ......ID 0,0-0,0}
+12-31 04:34:24.623   822   868 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-31 04:34:24.623   822   868 D SplashScreenView: Branding: view: android.view.View{6da87a6 G.ED..... ......I. 0,0-0,0 #10204dc android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-31 04:34:24.631   822   877 W Parcel  : Expecting binder but got null!
+12-31 04:34:24.641  3326  3369 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-31 04:34:24.680   324   324 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-31 04:34:24.694  1110  4703 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-31 04:34:24.727  1330  1400 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-31 04:34:24.742  1012  1012 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-31 04:34:24.743  1012  1012 D MediaPlayerList: Name of package changed: com.google.android.gm
+12-31 04:34:24.756   482   643 W system_server: Long monitor contention with owner binder:482_F (1857) at void com.android.server.job.controllers.QuotaController$Timer.stopTrackingJob(com.android.server.job.controllers.JobStatus)(QuotaController.java:2173) waiters=1 in void com.android.server.job.controllers.BackgroundJobsController$1.updateJobsForUid(int, boolean) for 341ms
+12-31 04:34:24.787  3326  3387 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of atsi@ca650a2
+12-31 04:34:24.793  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.pause.PauseActivity@ab19b37 in: STOPPED
+12-31 04:34:24.794  4015  4015 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=app.focushome.pause.PauseActivity@ab19b37
+12-31 04:34:24.807   287   287 D Zygote  : Forked child process 5025
+12-31 04:34:24.840   482   660 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS |
+12-31 04:34:24.863   822   822 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-31 04:34:24.864   823   852 I PermissionControllerServiceImpl: Updating user sensitive for uid 10144
+12-31 04:34:24.867  1040  1040 D CarrierSvcBindHelper: onPackageModified: com.google.android.gm
+12-31 04:34:24.867  1040  1040 D CarrierSvcBindHelper: No carrier app for: 0
+12-31 04:34:24.868   482   650 I RoleService: Granting default roles...
+12-31 04:34:24.880  5025  5025 I ogle.android.gm: Using CollectorTypeCC GC.
+12-31 04:34:24.881  5025  5025 W ogle.android.gm: Unexpected CPU variant for x86: x86_64.
+12-31 04:34:24.881  5025  5025 W ogle.android.gm: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-31 04:34:24.883   375   396 I adbd    : jdwp connection from 5025
+12-31 04:34:24.887  3866  5029 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-31 04:34:24.893  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.pause.PauseActivity@ab19b37 in: DESTROYED
+12-31 04:34:24.893  4015  4015 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-31 04:34:24.894   482  1682 W InputManager-JNI: Input channel object '19fba6c app.focushome/app.focushome.pause.PauseActivity (client)' was disposed without first being removed with the input manager!
+12-31 04:34:24.899   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4e90
+12-31 04:34:24.899   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b46b0
+12-31 04:34:24.902  5025  5025 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10144; state: ENABLED
+12-31 04:34:24.985  4492  4535 W Parcel  : Expecting binder but got null!
+12-31 04:34:24.991  5025  5025 D nativeloader: Configuring classloader-namespace for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/app/PrebuiltGmail/lib/x86_64:/product/app/PrebuiltGmail/PrebuiltGmail.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gm
+12-31 04:34:24.993  5025  5025 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/app/PrebuiltGmail/lib/x86_64:/product/app/PrebuiltGmail/PrebuiltGmail.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gm
+12-31 04:34:24.993  5025  5025 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/app/PrebuiltGmail/lib/x86_64:/product/app/PrebuiltGmail/PrebuiltGmail.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gm
+12-31 04:34:24.998  5025  5025 D nativeloader: Configuring vendor-classloader-namespace for unbundled product apk /product/app/PrebuiltGmail/PrebuiltGmail.apk. target_sdk_version=33, uses_libraries=, library_path=/product/app/PrebuiltGmail/lib/x86_64:/product/app/PrebuiltGmail/PrebuiltGmail.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gm:/product/lib64:/system/product/lib64
+12-31 04:34:25.004  1040  1040 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gm
+12-31 04:34:25.032   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b3f90
+12-31 04:34:25.032   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b3f90
+12-31 04:34:25.040  5025  5025 V GraphicsEnvironment: ANGLE Developer option for 'com.google.android.gm' set to: 'default'
+12-31 04:34:25.040  5025  5025 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.gm: false
+12-31 04:34:25.040  5025  5025 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-31 04:34:25.049  5025  5025 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-31 04:34:25.050  5025  5025 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-31 04:34:25.069   822   877 D EGL_emulation: app_time_stats: avg=1009.41ms min=80.25ms max=2573.10ms count=3
+12-31 04:34:25.098  1078  1078 W FrameTracker: Missed App frame:UNKNOWN: 74, 12726, 101566354, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:25.098  1078  1078 W FrameTracker: Missed SF frame:UNKNOWN: 74, 12726, 101566354, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:25.098  1078  1078 W FrameTracker: Missed App frame:UNKNOWN: 328, 12734, 70179800, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:25.098  1078  1078 W FrameTracker: Missing SF jank callback for vsyncId: 12758, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:25.098  1078  1078 W FrameTracker: Missed App frame:UNKNOWN: 10, 12884, 33495589, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:25.098  1078  1078 W FrameTracker: Missed SF frame:UNKNOWN: 10, 12884, 33495589, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:25.098  1078  1078 W FrameTracker: Missing SF jank callback for vsyncId: 12891, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-31 04:34:25.098  1078  2101 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-9 - not enough time since last trigger
+12-31 04:34:25.108  4015  4166 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@ec59247]
+12-31 04:34:25.109  4015  4166 I TestRunner: finished: pauseScreenShowsAndLogsTurningBack(app.focushome.ServicesTest)

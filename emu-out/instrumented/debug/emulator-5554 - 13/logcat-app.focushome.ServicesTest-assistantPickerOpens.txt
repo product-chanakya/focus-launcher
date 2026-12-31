@@ -1,0 +1,265 @@
+12-31 04:34:42.148  4015  4166 I TestRunner: started: assistantPickerOpens(app.focushome.ServicesTest)
+12-31 04:34:42.148  1012  1048 D BtGatt.GattService: registerScanner() - UUID=79545dfa-9267-469e-a202-6e6747176c0f
+12-31 04:34:42.148  1012  1048 I bt_stack: [INFO:le_scanning_manager.cc(141)] RegisterScanner in shim layer
+12-31 04:34:42.148  1012  1292 D BtGatt.GattService: onScannerRegistered() - UUID=79545dfa-9267-469e-a202-6e6747176c0f, scannerId=2, status=0
+12-31 04:34:42.149  1110  2613 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=2 mScannerId=0
+12-31 04:34:42.150  1012  1048 D BtGatt.GattService: start scan with filters
+12-31 04:34:42.150  4015  4166 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@ec0b3fc]
+12-31 04:34:42.152  1012  1048 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null]])
+12-31 04:34:42.154  1012  1048 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10120]]
+12-31 04:34:42.155  1012  1048 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-31 04:34:42.155  1012  1048 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:465 get_profile_interface: get_profile_interface: id = activity_attribution
+12-31 04:34:42.155  1012  1307 D BtGatt.ScanManager: handling starting scan
+12-31 04:34:42.160  4015  4166 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-31 04:34:42.162  1330  1330 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.wallet.service.BIND pkg=com.google.android.gms }
+12-31 04:34:42.210   324   324 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-31 04:34:42.232  1078  1833 D EGL_emulation: app_time_stats: avg=381.41ms min=48.94ms max=1501.05ms count=5
+12-31 04:34:42.236  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.assist.AssistPickerActivity@68f4e7e in: PRE_ON_CREATE
+12-31 04:34:42.237  4015  4015 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-31 04:34:42.322  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.assist.AssistPickerActivity@68f4e7e in: CREATED
+12-31 04:34:42.322  4015  4015 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=app.focushome.assist.AssistPickerActivity@68f4e7e
+12-31 04:34:42.322  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.assist.AssistPickerActivity@68f4e7e in: STARTED
+12-31 04:34:42.322  4015  4015 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=app.focushome.assist.AssistPickerActivity@68f4e7e
+12-31 04:34:42.336  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.assist.AssistPickerActivity@68f4e7e in: RESUMED
+12-31 04:34:42.336  4015  4015 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=app.focushome.assist.AssistPickerActivity@68f4e7e
+12-31 04:34:42.348  2463  4100 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10115; state: ENABLED
+12-31 04:34:42.358  1142  1568 D WifiSlice: calling uid name : com.google.android.settings.intelligence
+12-31 04:34:42.362  4015  4233 W Parcel  : Expecting binder but got null!
+12-31 04:34:42.368  1613  2245 I AiAiCaptions: turnCaptionsOff() turning off captions because: Setting changed.
+12-31 04:34:42.377  1613  2245 I AiAiCaptions: maybeUpdateComponentsManagerAndRegisterListeners(): should not be enabled
+12-31 04:34:42.377  1613  2245 I AiAiCaptions: ComponentsManagerImpl::update()
+12-31 04:34:42.378  1613  2245 I AiAiCaptions: updateBasicComponents::updateBasicComponents()
+12-31 04:34:42.380  1613  2245 I AiAiCaptions: Disable com.google.android.apps.miphone.aiai.captions.settingsui.settingsactivity.CaptionsSettingsActivity (reason: Captions is disabled in device config)
+12-31 04:34:42.395  4015  4015 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-31 04:34:42.400   482  4576 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-31 04:34:42.400   482  4576 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-31 04:34:42.410   482  4576 D EGL_emulation: eglCreateContext: 0x7119685ba810: maj 3 min 0 rcv 3
+12-31 04:34:42.426   482  4576 D EGL_emulation: eglMakeCurrent: 0x7119685ba810: ver 3 0 (tinfo 0x711b70c22180) (first time)
+12-31 04:34:42.503   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b3690
+12-31 04:34:42.503   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4e30
+12-31 04:34:42.552  1541  1897 I SP      : Download stopped: expressive_concepts_triggering:2022011819_en, succeeded, size: 1097741
+12-31 04:34:42.594  4015  4015 W OnBackInvokedCallback: OnBackInvokedCallback is not enabled for the application.
+12-31 04:34:42.594  4015  4015 W OnBackInvokedCallback: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-31 04:34:42.631   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4e90
+12-31 04:34:42.631   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4e90
+12-31 04:34:42.631   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4e90
+12-31 04:34:42.631   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4e90
+12-31 04:34:42.632  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:42.642   482   576 W ziparchive: Unable to open '/data/app/~~V5tMYVpU_PbhjIyRQ4CxHw==/app.focushome-_KPmdit9nQYCpAcXL0vvRQ==/base.dm': No such file or directory
+12-31 04:34:42.643   482   576 I ActivityTaskManager: Displayed app.focushome/.assist.AssistPickerActivity: +375ms
+12-31 04:34:42.645  1142  1440 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/call_volume
+12-31 04:34:42.649   482   650 E RoleControllerManager: Error calling grantDefaultRoles()
+12-31 04:34:42.649   482   650 E RoleControllerManager: java.util.concurrent.TimeoutException
+12-31 04:34:42.649   482   650 E RoleControllerManager: 	at com.android.permission.jarjar.com.android.internal.infra.AndroidFuture.triggerTimeout(AndroidFuture.java:289)
+12-31 04:34:42.649   482   650 E RoleControllerManager: 	at com.android.permission.jarjar.com.android.internal.infra.AndroidFuture$$ExternalSyntheticLambda2.run(Unknown Source:2)
+12-31 04:34:42.649   482   650 E RoleControllerManager: 	at android.os.Handler.handleCallback(Handler.java:942)
+12-31 04:34:42.649   482   650 E RoleControllerManager: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-31 04:34:42.649   482   650 E RoleControllerManager: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-31 04:34:42.649   482   650 E RoleControllerManager: 	at android.os.Looper.loop(Looper.java:288)
+12-31 04:34:42.649   482   650 E RoleControllerManager: 	at com.android.server.SystemServer.run(SystemServer.java:962)
+12-31 04:34:42.649   482   650 E RoleControllerManager: 	at com.android.server.SystemServer.main(SystemServer.java:647)
+12-31 04:34:42.649   482   650 E RoleControllerManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 04:34:42.649   482   650 E RoleControllerManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-31 04:34:42.649   482   650 E RoleControllerManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:914)
+12-31 04:34:42.651   482  2313 W system_server: Long monitor contention with owner binder:482_8 (1076) at com.android.server.pm.Computer com.android.server.pm.PackageManagerService.snapshotComputer()(PackageManagerService.java:1111) waiters=2 in com.android.server.pm.Computer com.android.server.pm.PackageManagerService.snapshotComputer() for 230ms
+12-31 04:34:42.657  1142  5747 D SliceBuilder: Creating slice for: com.android.settings.notification.CallVolumePreferenceController
+12-31 04:34:42.658  1142  1440 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/call_volume) in: 27
+12-31 04:34:42.713  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-31 04:34:42.722  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-31 04:34:42.722  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.focushome fieldId=-1 fieldName=null extras=null}, false)
+12-31 04:34:42.722  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-31 04:34:42.723   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4470
+12-31 04:34:42.738  1613  2245 I AiAiCaptions: Disable com.google.android.apps.miphone.aiai.captions.CaptionsSettingsActivity (reason: Captions is disabled in device config)
+12-31 04:34:42.741  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-31 04:34:42.748  1613  2245 I AiAiCaptions: Disable com.google.android.apps.miphone.aiai.captions.downloadservice.CaptionsDownloadService (reason: Captions is disabled in device config)
+12-31 04:34:42.825   822   868 D SplashScreenView: Build android.window.SplashScreenView{1ca664c V.E...... ......ID 0,0-0,0}
+12-31 04:34:42.825   822   868 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-31 04:34:42.825   822   868 D SplashScreenView: Branding: view: android.view.View{920e695 G.ED..... ......I. 0,0-0,0 #10204dc android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-31 04:34:42.826  1110  4945 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:42.835  1110  4945 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:42.844  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:42.844  1110  4945 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:42.844  1110  4945 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:42.846  1110  4945 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:42.848  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:42.849  1110  4945 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:42.869  1330  1400 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-31 04:34:42.888  1078  1098 W System  : A resource failed to call release.
+12-31 04:34:42.888  1078  1098 W System  : A resource failed to call release.
+12-31 04:34:42.888  1078  1098 W System  : A resource failed to call release.
+12-31 04:34:42.892   822   877 W Parcel  : Expecting binder but got null!
+12-31 04:34:42.902  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.assist.AssistPickerActivity@68f4e7e in: PAUSED
+12-31 04:34:42.903  4015  4015 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=app.focushome.assist.AssistPickerActivity@68f4e7e
+12-31 04:34:42.905  1613  2508 I AiAiCaptions: Disable com.google.android.apps.miphone.aiai.captions.CaptionsForegroundService (reason: Captions is disabled in device config)
+12-31 04:34:42.973   324   324 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-31 04:34:43.070  1613  2508 I AiAiCaptions: Would disable com.google.android.apps.miphone.aiai.captions.tulip.audiosource.impl.CIS (reason: Captions is disabled in device config) but already disabled
+12-31 04:34:43.076   989  1005 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 1073; state: ENABLED
+12-31 04:34:43.083   482  2018 W system_server: Long monitor contention with owner binder:482_14 (2141) at int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, int, java.lang.String, boolean, int, java.lang.String, java.lang.String, int)(ActivityManagerService.java:12764) waiters=0 in void com.android.server.am.ActivityManagerService.finishReceiver(android.os.IBinder, int, java.lang.String, android.os.Bundle, boolean, int) for 216ms
+12-31 04:34:43.083  1613  2508 I AiAiCaptions: Disable com.google.android.apps.miphone.aiai.captions.CaptionsOnboardingService (reason: Captions is disabled in device config)
+12-31 04:34:43.104  1110  4866 I GMS_MM_Logger: Memory Metric Logging not allowed. Stopping.
+12-31 04:34:43.118  1541  1897 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 7 pending: manifests:kc_tflite_model-20220919 @ {W:b:u:l, bg}, manifests:content_cache-2022112214 @ {W:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 @ {m:b:u:l, bg}, transformer_concept:2023011913_en @ {m:b:u:l, bg}, transformer_expression:2023012316_en @ {m:b:u:l, bg}, ranking_model:gesture-ranking-20211120_163517 @ {m:b:u:l, fg}, next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb @ {m:b:u:l, bg}
+12-31 04:34:43.126  1613  2508 I AiAiCaptions: Disable com.google.android.apps.miphone.aiai.captions.notificationbroadcastreceiver.CaptionsNotificationBroadcastReceiver (reason: Captions is disabled in device config)
+12-31 04:34:43.134  1613  2508 I AiAiCaptions: Disable com.google.android.apps.miphone.aiai.captions.quicksetting.CaptionsTileService (reason: Captions is disabled in device config)
+12-31 04:34:43.150  1613  2508 I AiAiCaptions: setVolumeControlEnabled() changing volume control state to disabled because: Captions is disabled in device config
+12-31 04:34:43.154  1541  1897 I SP      : Download stopped: emoji:60932fe37d5f6d7a3e60488d8a1755c4, succeeded, size: 89667
+12-31 04:34:43.172  1613  2508 I AiAiCaptions: updateAndLogResult(): updated components
+12-31 04:34:43.190  1613  4050 I AiAiEcho: Settings cha with uri: content://settings/secure/odi_captions_volume_ui_enabled
+12-31 04:34:43.191  1613  1624 I ogle.android.as: Background young concurrent copying GC freed 63999(5035KB) AllocSpace objects, 0(0B) LOS objects, 45% free, 6341KB/11MB, paused 70.406ms,47us total 789.143ms
+12-31 04:34:43.192  1613  1998 I AiAiEcho: Predicting[0]:
+12-31 04:34:43.192  1613  1998 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-31 04:34:43.192  1613  1998 I AiAiEcho: Predicting[0]:
+12-31 04:34:43.192  1613  1998 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-31 04:34:43.193  1142  5747 D SliceBuilder: Creating slice for: com.android.settings.notification.RingVolumePreferenceController
+12-31 04:34:43.194  1613  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-31 04:34:43.195  1613  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-31 04:34:43.195  1613  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-31 04:34:43.195  1613  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-31 04:34:43.197  1142  5747 D SliceBuilder: Creating slice for: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionDetailPreferenceController
+12-31 04:34:43.200  1142  1568 D SliceBuilder: Creating slice for: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-31 04:34:43.202  1142  1568 D SliceBuilder: Creating slice for: com.android.settings.notification.RingVolumePreferenceController
+12-31 04:34:43.204  1142  5747 D SliceBuilder: Creating slice for: com.android.settings.notification.MediaVolumePreferenceController
+12-31 04:34:43.205  1142  5747 D MediaVolumePreCtrl: The slice doesn't support end item
+12-31 04:34:43.207  1142  5747 D SliceBuilder: Creating slice for: com.android.settings.notification.CallVolumePreferenceController
+12-31 04:34:43.209  1142  1568 D SliceBuilder: Creating slice for: com.android.settings.notification.RingVolumePreferenceController
+12-31 04:34:43.212  1110  4945 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:43.226  1110  4945 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:43.230  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:43.231  1110  4945 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:43.231  1110  4945 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:43.231  1110  4945 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:43.231  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:43.231  1110  4945 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:43.240  1142  1425 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:43.241  1142  1425 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/media_volume
+12-31 04:34:43.241  1142  1425 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/media_volume) in: 1
+12-31 04:34:43.260  1142  1568 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/call_volume
+12-31 04:34:43.260  1142  1568 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/ring_volume
+12-31 04:34:43.260  1142  1568 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/media_volume
+12-31 04:34:43.270  1330  1400 I Icing   : Indexing done com.google.android.gms-apps
+12-31 04:34:43.270  1330  1400 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-31 04:34:43.270  1330  1400 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-31 04:34:43.311  1330  1400 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-31 04:34:43.362  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:43.362  1142  1425 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:43.363  1142  1425 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/media_volume
+12-31 04:34:43.364  1142  1142 D SettingsSliceProvider: Stopping background worker for: content://com.android.settings.slices/action/media_volume
+12-31 04:34:43.384  1142  1425 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/media_volume) in: 22
+12-31 04:34:43.385  1330  1400 I Icing   : Indexing done com.google.android.gms-apps
+12-31 04:34:43.453  1142  1440 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/ring_volume
+12-31 04:34:43.453  1142  1160 D SliceBuilder: Creating slice for: com.android.settings.notification.SeparateRingVolumePreferenceController
+12-31 04:34:43.462  1142  1160 D SliceBuilder: Creating slice for: com.android.settings.notification.SeparateRingVolumePreferenceController
+12-31 04:34:43.470  1142  1425 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:43.493   482  2313 W system_server: Long monitor contention with owner android.anim (580) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=0 in android.app.ActivityTaskManager$RootTaskInfo com.android.server.wm.ActivityTaskManagerService.getFocusedRootTaskInfo() for 242ms
+12-31 04:34:43.584  1142  1160 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/separate_ring_volume
+12-31 04:34:43.590  1142  1425 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/call_volume
+12-31 04:34:43.616  1078  2076 D OneSearchSuggestProvider: Shut down the binder channel
+12-31 04:34:43.617  1078  1100 I s.nexuslauncher: oneway function results for code 2 on binder at 0x7118f85d9e70 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-31 04:34:43.629  1705  2740 I PBSessionCacheImpl: Deleted sessionId[7500467993045975] from persistence.
+12-31 04:34:43.629   822   877 D EGL_emulation: app_time_stats: avg=2447.26ms min=2447.26ms max=2447.26ms count=1
+12-31 04:34:43.644   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b43b0
+12-31 04:34:43.649  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.assist.AssistPickerActivity@68f4e7e in: STOPPED
+12-31 04:34:43.650  4015  4015 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=app.focushome.assist.AssistPickerActivity@68f4e7e
+12-31 04:34:43.653   482  2141 W system_server: Long monitor contention with owner binder:482_1D (2316) at boolean com.android.server.am.ActivityManagerService.unbindService(android.app.IServiceConnection)(ActivityManagerService.java:12781) waiters=1 in int com.android.server.am.ActivityManagerService.broadcastIntentWithFeature(android.app.IApplicationThread, java.lang.String, android.content.Intent, java.lang.String, android.content.IIntentReceiver, int, java.lang.String, android.os.Bundle, java.lang.String[], java.lang.String[], java.lang.String[], int, android.os.Bundle, boolean, boolean, int) for 209ms
+12-31 04:34:43.655  1142  1440 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/ring_volume) in: 293
+12-31 04:34:43.655  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:43.655  1142  1440 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/media_volume
+12-31 04:34:43.657  1142  1440 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/media_volume) in: 2
+12-31 04:34:43.657  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:43.658  1142  1425 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/call_volume) in: 274
+12-31 04:34:43.659  1142  1425 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:43.660   482   610 W system_server: Long monitor contention with owner binder:482_1D (2316) at boolean com.android.server.am.ActivityManagerService.unbindService(android.app.IServiceConnection)(ActivityManagerService.java:12781) waiters=2 in int com.android.server.am.ActivityManagerService$LocalService.broadcastIntent(android.content.Intent, android.content.IIntentReceiver, java.lang.String[], boolean, int, int[], android.os.Bundle) for 204ms
+12-31 04:34:43.662  4492  4535 W Parcel  : Expecting binder but got null!
+12-31 04:34:43.668  1142  1425 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/notification_volume
+12-31 04:34:43.687  1142  1425 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/notification_volume) in: 20
+12-31 04:34:43.713  1110  4703 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:43.716  1142  1142 D SettingsSliceProvider: Starting background worker for: content://com.android.settings.slices/action/media_volume
+12-31 04:34:43.762   822   877 D EGL_emulation: app_time_stats: avg=2588.01ms min=2588.01ms max=2588.01ms count=1
+12-31 04:34:43.776   822   822 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-31 04:34:43.778  1012  1012 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-31 04:34:43.780  1012  1012 D MediaPlayerList: Name of package changed: com.google.android.as
+12-31 04:34:43.783  1142  1160 D SliceBuilder: Creating slice for: com.android.settings.notification.NotificationVolumePreferenceController
+12-31 04:34:43.790  1613  2041 I AiAiNowPlaying: Now Playing config changed. Refreshing FA controller
+12-31 04:34:43.799  1613  2424 I AiAiFed : [Now Playing Recognitions FA] *** disabled *** [mode=FEDERATION population=aiai/sense/ambientmusic/]
+12-31 04:34:43.804  1142  1440 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/separate_ring_volume
+12-31 04:34:43.814   482   660 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS |
+12-31 04:34:43.815   482  2018 W InputManager-JNI: Input channel object '94fe68 Splash Screen app.focushome.test (client)' was disposed without first being removed with the input manager!
+12-31 04:34:43.825   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b3b70
+12-31 04:34:43.833  1142  1440 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/separate_ring_volume) in: 176
+12-31 04:34:43.833  1110  4703 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:43.834  1110  4703 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:43.834  1110  4703 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:43.834  1110  4703 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:43.834  1110  4703 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:43.835  1110  4703 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:43.836  1110  4703 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:43.841  1330  1348 I gle.android.gms: Background young concurrent copying GC freed 227369(12MB) AllocSpace objects, 78(2456KB) LOS objects, 42% free, 18MB/31MB, paused 26us,21us total 544.460ms
+12-31 04:34:43.842  1330  1400 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-31 04:34:43.854  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-31 04:34:43.855  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-31 04:34:43.855  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.focushome.test fieldId=-1 fieldName=null extras=null}, false)
+12-31 04:34:43.855  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-31 04:34:43.857   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b0b10
+12-31 04:34:43.857   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4470
+12-31 04:34:43.865  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-31 04:34:43.870   482   650 I RoleService: Granting default roles...
+12-31 04:34:43.886  1705  2510 W SearchServiceCore: Abort, client detached.
+12-31 04:34:43.891   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4e30
+12-31 04:34:43.895  3326  3430 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@f066b4a
+12-31 04:34:43.942  1613  2424 I TrainerClient: Preparing to schedule training for population:aiai/sense/ambientmusic/ session_name:ambientmusic
+12-31 04:34:43.964  1142  1425 W LocalMediaManager: BluetoothAdapter is null or muting expected device not exist
+12-31 04:34:43.977  1142  1155 I ndroid.settings: Background young concurrent copying GC freed 22399(1277KB) AllocSpace objects, 2(104KB) LOS objects, 19% free, 6028KB/7450KB, paused 24us,9us total 231.252ms
+12-31 04:34:43.984   482   576 W ziparchive: Unable to open '/data/app/~~-xBb-LAYs7brTudADTjFXQ==/app.focushome.test-toOKQgdvoy7Ko7PLDwJ0TA==/base.dm': No such file or directory
+12-31 04:34:44.004  1330  1400 I Icing   : Indexing done com.google.android.gms-apps
+12-31 04:34:44.010  1330  1400 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-31 04:34:44.010  1613  2041 I ModelReloader: Cancelled all jobs.
+12-31 04:34:44.011  1330  1400 I Icing   : Indexing done com.google.android.gms-apps
+12-31 04:34:44.011  1613  2041 I AmbientMusicServiceMana: Unloading model 9f6ad62a-1f0b-11e7-87c5-40a8f03d3f15
+12-31 04:34:44.011  1613  2041 I SoundTriggerManagerComp: Unloading model 9f6ad62a-1f0b-11e7-87c5-40a8f03d3f15
+12-31 04:34:44.013   482  2185 W system_server: Long monitor contention with owner binder:482_2 (574) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int)(ActivityManagerService.java:12593) waiters=7 in boolean com.android.server.am.ActivityManagerService.stopServiceToken(android.content.ComponentName, android.os.IBinder, int) for 295ms
+12-31 04:34:44.017  1110  4703 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:44.019  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.assist.AssistPickerActivity@68f4e7e in: DESTROYED
+12-31 04:34:44.019  4015  4015 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-31 04:34:44.031   482   576 I ActivityTaskManager: Displayed app.focushome.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity: +1s46ms
+12-31 04:34:44.035   482   899 W InputManager-JNI: Input channel object '3c6bc9e app.focushome/app.focushome.assist.AssistPickerActivity (client)' was disposed without first being removed with the input manager!
+12-31 04:34:44.037  1541  1897 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 6 pending: manifests:kc_tflite_model-20220919 @ {W:b:u:l, bg}, manifests:content_cache-2022112214 @ {W:b:u:l, bg}, transformer_concept:2023011913_en @ {m:b:u:l, bg}, transformer_expression:2023012316_en @ {m:b:u:l, bg}, ranking_model:gesture-ranking-20211120_163517 @ {m:b:u:l, fg}, next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb @ {m:b:u:l, bg}
+12-31 04:34:44.045   283   356 I netd    : tetherGetStats() -> {[]} <0.45ms>
+12-31 04:34:44.051  1110  4703 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:44.062  1110  4703 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:44.066  1142  1160 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/notification_volume
+12-31 04:34:44.066  1142  5747 D SliceBuilder: Creating slice for: com.android.settings.notification.NotificationVolumePreferenceController
+12-31 04:34:44.068  1110  4703 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:44.072  5171  5466 I PermissionControllerServiceImpl: Updating user sensitive for uid 10116
+12-31 04:34:44.097   283   356 I netd    : bandwidthSetGlobalAlert(2097152) <2.11ms>
+12-31 04:34:44.103  1110  4703 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:44.104  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:44.105  1142  1440 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/alarm_volume
+12-31 04:34:44.106   283   356 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.86ms>
+12-31 04:34:44.106  1142  1440 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/alarm_volume) in: 2
+12-31 04:34:44.107   283   356 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.76ms>
+12-31 04:34:44.111  1110  4703 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:44.113  1110  4703 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:44.117  1110  4703 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:44.118  1040  1040 D CarrierSvcBindHelper: onPackageModified: com.google.android.as
+12-31 04:34:44.119  1040  1040 D CarrierSvcBindHelper: No carrier app for: 0
+12-31 04:34:44.120  2463  3162 W TrainerGrpcBindableService: Cancelling training failed [population=aiai/sense/ambientmusic/, session=ambientmusic]
+12-31 04:34:44.120  2463  3162 W TrainerGrpcBindableService: kg: 17: InAppTraining API not enabled!
+12-31 04:34:44.120  2463  3162 W TrainerGrpcBindableService: 	at vi.e(PG:2)
+12-31 04:34:44.120  2463  3162 W TrainerGrpcBindableService: 	at b.C(PG:1)
+12-31 04:34:44.120  2463  3162 W TrainerGrpcBindableService: 	at te.b(PG:2)
+12-31 04:34:44.120  2463  3162 W TrainerGrpcBindableService: 	at avn.run(PG:6)
+12-31 04:34:44.120  2463  3162 W TrainerGrpcBindableService: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-31 04:34:44.120  2463  3162 W TrainerGrpcBindableService: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-31 04:34:44.120  2463  3162 W TrainerGrpcBindableService: 	at java.lang.Thread.run(Thread.java:1012)
+12-31 04:34:44.121  1040  1040 D ImsResolver: maybeAddedImsService, packageName: com.google.android.as
+12-31 04:34:44.123  1613  3223 W AiAiFed : [Now Playing Recognitions FA] Canceling training failed [mode=FEDERATION, population=aiai/sense/ambientmusic/, session=ambientmusic]
+12-31 04:34:44.123  1613  3223 W AiAiFed : npd: UNKNOWN
+12-31 04:34:44.123  1613  3223 W AiAiFed : 	at nzw.D(PG:2)
+12-31 04:34:44.123  1613  3223 W AiAiFed : 	at nrm.a(PG:3)
+12-31 04:34:44.123  1613  3223 W AiAiFed : 	at nse.run(PG:2)
+12-31 04:34:44.123  1613  3223 W AiAiFed : 	at nwz.run(PG:2)
+12-31 04:34:44.123  1613  3223 W AiAiFed : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-31 04:34:44.123  1613  3223 W AiAiFed : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-31 04:34:44.123  1613  3223 W AiAiFed : 	at java.lang.Thread.run(Thread.java:1012)
+12-31 04:34:44.125  1142  1160 D SliceBuilder: Creating slice for: com.android.settings.notification.AlarmVolumePreferenceController
+12-31 04:34:44.126  4015  4166 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@ec0b3fc]
+12-31 04:34:44.126  4015  4166 I TestRunner: finished: assistantPickerOpens(app.focushome.ServicesTest)

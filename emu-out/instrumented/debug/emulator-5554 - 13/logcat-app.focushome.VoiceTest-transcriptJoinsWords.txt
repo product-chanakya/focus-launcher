@@ -1,0 +1,17 @@
+12-31 04:35:01.861  4015  4166 I TestRunner: started: transcriptJoinsWords(app.focushome.VoiceTest)
+12-31 04:35:01.895  4015  4015 I Choreographer: Skipped 36 frames!  The application may be doing too much work on its main thread.
+12-31 04:35:01.926  4015  4015 I MonitoringInstr: Finishing activity: app.focushome.MainActivity@2f2ab09
+12-31 04:35:01.967  4015  4015 D LifecycleMonitor: Lifecycle status change: app.focushome.MainActivity@2f2ab09 in: DESTROYED
+12-31 04:35:01.982   482  2313 W InputManager-JNI: Input channel object '2514b7d app.focushome/app.focushome.MainActivity (client)' was disposed without first being removed with the input manager!
+12-31 04:35:02.011   482   573 W InputManager-JNI: Input channel object 'da6cd1 Splash Screen app.focushome (client)' was disposed without first being removed with the input manager!
+12-31 04:35:02.023   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b65d0
+12-31 04:35:02.023   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4050
+12-31 04:35:02.023   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4110
+12-31 04:35:02.023   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4230
+12-31 04:35:02.024   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4230
+12-31 04:35:02.024   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4a70
+12-31 04:35:02.024   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b6150
+12-31 04:35:02.024   324   373 W TransactionTracing: Could not find layer handle 0x79bef15b4230
+12-31 04:35:02.025  4015  4166 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@99e01a5]
+12-31 04:35:02.028  4015  4166 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@99e01a5]
+12-31 04:35:02.033  4015  4166 I TestRunner: finished: transcriptJoinsWords(app.focushome.VoiceTest)

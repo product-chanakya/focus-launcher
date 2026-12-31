@@ -1,0 +1,15 @@
+PASS install
+PASS screen drawer
+PASS screen insights
+PASS screen setup
+PASS screen digest
+home holders:         holders=app.focushome
+PASS home button opens Focus Home
+assistant holders:         holders=app.focushome
+PASS can be set as default digital assistant
+PASS assist key opens voice
+    Live notification listeners (7):
+      ComponentInfo{android/com.android.server.am.AppFGSTracker$NotificationListener} (user -1): android.service.notification.NotificationListenerService$NotificationListenerWrapper@2d649a9 SYSTEM
+      ComponentInfo{com.android.systemui/com.android.systemui.statusbar.NotificationListener} (user -1): android.service.notification.INotificationListener$Stub$Proxy@1650b2e SYSTEM
+      ComponentInfo{com.google.android.apps.nexuslauncher/com.android.launcher3.notification.NotificationListener} (user 0): android.service.notification.INotificationListener$Stub$Proxy@6f7d94f
+PASS no crashes in log

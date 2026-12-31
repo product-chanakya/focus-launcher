@@ -1,0 +1,4 @@
+12-31 04:35:09.253  4015  4166 I TestRunner: started: usageSaveWritesTodaysSummary(app.focushome.WorkersTest)
+12-31 04:35:09.324   822   877 D EGL_emulation: app_time_stats: avg=382.17ms min=1.47ms max=802.69ms count=3
+12-31 04:35:09.350   427  4720 D NuPlayerDriver: NuPlayerDriver(0x71d224dcf430) created, clientPid(822)
+12-31 04:35:09.358  4015  4166 I TestRunner: finished: usageSaveWritesTodaysSummary(app.focushome.WorkersTest)

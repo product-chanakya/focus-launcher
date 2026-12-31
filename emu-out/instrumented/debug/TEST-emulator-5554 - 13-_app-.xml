@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="app.focushome.HomeFlowTest" tests="18" failures="0" errors="0" skipped="0" time="70.907" timestamp="2026-12-31T04:35:10" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 13" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="eachScreenOpens" classname="app.focushome.HomeFlowTest" time="6.507" />
+  <testcase name="homeShowsFocusPromptAndButtons" classname="app.focushome.HomeFlowTest" time="3.139" />
+  <testcase name="settingFocusShowsIt" classname="app.focushome.HomeFlowTest" time="3.679" />
+  <testcase name="usageAccessShowsBudgetBar" classname="app.focushome.HomeFlowTest" time="2.562" />
+  <testcase name="pinAnAppFromAllApps" classname="app.focushome.HomeFlowTest" time="5.379" />
+  <testcase name="digestRouteOpens" classname="app.focushome.ServicesTest" time="1.91" />
+  <testcase name="pauseScreenShowsAndLogsTurningBack" classname="app.focushome.ServicesTest" time="2.54" />
+  <testcase name="pauseOpenButtonUnlocksAfterWait" classname="app.focushome.ServicesTest" time="6.067" />
+  <testcase name="notificationScreeningHoldsAndLetsThrough" classname="app.focushome.ServicesTest" time="5.247" />
+  <testcase name="usageStatsCountAnotherApp" classname="app.focushome.ServicesTest" time="5.467" />
+  <testcase name="assistantPickerOpens" classname="app.focushome.ServicesTest" time="1.985" />
+  <testcase name="voiceOpensSettings" classname="app.focushome.VoiceTest" time="3.146" />
+  <testcase name="voiceShowsScreenTime" classname="app.focushome.VoiceTest" time="5.176" />
+  <testcase name="transcriptJoinsWords" classname="app.focushome.VoiceTest" time="0.181" />
+  <testcase name="recognisesSpeechOffline" classname="app.focushome.VoiceTest" time="2.533" />
+  <testcase name="unknownQuestionIsHandedOff" classname="app.focushome.VoiceTest" time="4.272" />
+  <testcase name="digestPostsOneSummaryNotification" classname="app.focushome.WorkersTest" time="0.405" />
+  <testcase name="usageSaveWritesTodaysSummary" classname="app.focushome.WorkersTest" time="0.101" />
+</testsuite>

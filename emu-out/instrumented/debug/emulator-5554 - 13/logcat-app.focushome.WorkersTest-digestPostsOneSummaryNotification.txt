@@ -1,0 +1,6 @@
+12-31 04:35:08.851  4015  4166 I TestRunner: started: digestPostsOneSummaryNotification(app.focushome.WorkersTest)
+12-31 04:35:08.854  4015  4166 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-31 04:35:08.874  6505  6715 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-31 04:35:08.882  6505  6716 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-31 04:35:09.188  1613  2009 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-31 04:35:09.252  4015  4166 I TestRunner: finished: digestPostsOneSummaryNotification(app.focushome.WorkersTest)

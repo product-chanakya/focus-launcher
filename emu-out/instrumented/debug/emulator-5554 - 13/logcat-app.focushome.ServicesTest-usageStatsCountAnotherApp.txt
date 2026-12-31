@@ -1,0 +1,1318 @@
+12-31 04:34:36.673  4015  4166 I TestRunner: started: usageStatsCountAnotherApp(app.focushome.ServicesTest)
+12-31 04:34:36.674  1541  1897 I SP      : Successfully got manifest for delight-manifest: manifests:delight-2023020919
+12-31 04:34:36.685  1541  1897 I SuperDelight: SuperDelightDownloadMetadataParser.parse():185 SuperDelightDownloadMetadataParser#parse(delight): Manifest parsed with 885 packs
+12-31 04:34:36.689  4015  4166 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@d20aa91]
+12-31 04:34:36.689  1541  1936 I JobSchedulerImpl: JobSchedulerImpl.schedule():91 Schedule task: mdd_download_task_unmetered_battery (id=-1811300920). Success.
+12-31 04:34:36.690  5025  5042 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10144; state: ENABLED
+12-31 04:34:36.698   482  1076 W system_server: Long monitor contention with owner binder:482_D (1682) at int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, int, java.lang.String, boolean, int, java.lang.String, java.lang.String, int)(ActivityManagerService.java:12764) waiters=5 in java.lang.String com.android.server.am.ActivityManagerService.getTagForIntentSender(android.content.IIntentSender, java.lang.String) for 182ms
+12-31 04:34:36.699   482   876 W system_server: Long monitor contention with owner binder:482_D (1682) at int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, int, java.lang.String, boolean, int, java.lang.String, java.lang.String, int)(ActivityManagerService.java:12764) waiters=6 in android.app.ContentProviderHolder com.android.server.am.ContentProviderHelper.getContentProviderImpl(android.app.IApplicationThread, java.lang.String, android.os.IBinder, int, java.lang.String, java.lang.String, boolean, int) for 151ms
+12-31 04:34:36.701  1110  4866 W .gms.persistent: Long monitor contention with owner netscheduler-queue-handler (3415) at void bytk.e()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in boolean bytk.h(long, byps) for 179ms
+12-31 04:34:36.704  1541  1897 I SP      : Successfully got manifest for expressive_concepts_triggering-manifest: manifests:expressive_concepts_triggering-2022062400
+12-31 04:34:36.713  1330  2983 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+12-31 04:34:36.715  1330  3245 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+12-31 04:34:36.715  1541  1897 I SP      : Successfully got manifest for dynamic_art-manifest: manifests:dynamic_art-20220108
+12-31 04:34:36.719  1330  5467 I Checkin : [AndroidCheckinProtoModule] Checkin reason type: 1 attempt count: 1.
+12-31 04:34:36.728  1541  1897 I SP      : Successfully got manifest for emoji-manifest: manifests:emoji-2023020111
+12-31 04:34:36.766  1110  4856 I SemanticLocation: [MDD] ModelBundleMetadata: File not found [CONTEXT service_id=173 ]
+12-31 04:34:36.766  1110  4856 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:714)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:245)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:245)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:245)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at bzxt.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at bzxd.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at bzxd.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at cadn.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at cadn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):36)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at cadn.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):17)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at cacs.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):68)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:463)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:7810)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-31 04:34:36.766  1110  4856 I SemanticLocation: 	... 22 more
+12-31 04:34:36.773  1541  1691 I SuperDelight: SuperDelightManager.lambda$syncDownloadableLanguageModels$8():568 SuperDelightManager#syncDownloadableLanguageModels(delight): [OnDevice] Syncing for version 2023020919
+12-31 04:34:36.781  1541  1897 I SP      : Successfully got manifest for transformer_concept-manifest: manifests:transformer_concept-2023011913
+12-31 04:34:36.787  1541  1897 I SP      : Syncing dynamic_art (20220108) with slices: [b1f6f47a53f7820be91b9fe247728980, 305f81355a729e382ea9f374dd286d9f], metadata: false
+12-31 04:34:36.788  1541  1897 I SP      : Successfully got manifest for transformer_expression-manifest: manifests:transformer_expression-2023012522
+12-31 04:34:36.789  1541  1897 I SP      : Successfully got manifest for ranking_model-manifest: manifests:ranking_model-20211120
+12-31 04:34:36.795  1541  1897 I SP      : Successfully got manifest for next-word-predictor-manifest: manifests:next-word-predictor-20230317
+12-31 04:34:36.800  1541  1897 I SP      : Successfully got manifest for gboard-small-speech-packs-manifest: manifests:gboard-small-speech-packs-1327534105
+12-31 04:34:36.805  1541  1897 I SP      : Syncing expressive_concepts_triggering (2022062400) with slices: [2022011819_en], metadata: false
+12-31 04:34:36.806  1541  1936 I SpeechPackManager: SpeechPackManager$2.onSuccess():359 refreshManifest() : Refreshed URL = https://dl.google.com/android/voice/gboard/terse/superpacks-manifest-20210519.json
+12-31 04:34:36.823  1541  1896 I ManagedDeviceCheckModule: ManagedDeviceCheckModule$1.onSuccess():64 notifyUnmanagedDeviceStatusChanged(): unmanagedDevice=false
+12-31 04:34:36.831  1012  1012 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-31 04:34:36.831  1012  1012 D MediaPlayerList: Name of package changed: com.google.android.googlequicksearchbox
+12-31 04:34:36.831   482   660 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS |
+12-31 04:34:36.836  1541  1897 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 1 candidates
+12-31 04:34:36.838  1541  1897 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 2 candidates
+12-31 04:34:36.839  3326  3387 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of atsi@ca650a2
+12-31 04:34:36.841   822   822 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-31 04:34:36.844  1541  1897 I SP      : Scheduling: download registered, 0 started, 0 paused, 3 scheduled, 3 pending: manifests:kc_tflite_model-20220919 * {W:b:u:l, bg}, manifests:content_cache-2022112214 * {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 * {m:b:u:l, bg}
+12-31 04:34:36.849  1541  1897 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 2 candidates
+12-31 04:34:36.860   482   650 I RoleService: Granting default roles...
+12-31 04:34:36.862  5171  5466 I PermissionControllerServiceImpl: Updating user sensitive for uid 10119
+12-31 04:34:36.862  1541  1897 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 2 candidates
+12-31 04:34:36.866  1541  1897 I SP      : Scheduling: download registered, 0 started, 0 paused, 4 scheduled, 4 pending: manifests:kc_tflite_model-20220919 * {W:b:u:l, bg}, manifests:content_cache-2022112214 * {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 * {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f * {m:b:u:l, bg}
+12-31 04:34:36.867  1541  1897 I EmojiSlicingStrategy: EmojiSlicingStrategy.matchEnabledLocalesWithPackLocales():127 matchEnabledLocalesWithPackLocales() : User enabled 1 locales; returning 1 slices
+12-31 04:34:36.867  1541  1897 I SP      : Syncing emoji (2023020111) with slices: [{60932fe37d5f6d7a3e60488d8a1755c4, m:*:*:*}], metadata: false
+12-31 04:34:36.877  1330  1400 W Icing   : No valid account for uploading user actions
+12-31 04:34:36.887  1040  1040 D CarrierSvcBindHelper: onPackageModified: com.google.android.googlequicksearchbox
+12-31 04:34:36.887  1040  1040 D CarrierSvcBindHelper: No carrier app for: 0
+12-31 04:34:36.892  3866  5637 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-31 04:34:36.899  1012  1012 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-31 04:34:36.899  1012  1012 D MediaPlayerList: Name of package changed: com.google.android.gms
+12-31 04:34:36.905   822   822 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-31 04:34:36.906  1040  1040 D ImsResolver: maybeAddedImsService, packageName: com.google.android.googlequicksearchbox
+12-31 04:34:36.906   482   660 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS |
+12-31 04:34:36.907  1110  2613 E GmsTaskScheduler: sendWakeUpEvent called on SchedulerClientBroadcastStrategy
+12-31 04:34:36.941  1541  1897 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 3 candidates
+12-31 04:34:36.958  1541  1552 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[10]
+12-31 04:34:36.958  1541  1552 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[10]
+12-31 04:34:36.959   482   569 I system_server: Background young concurrent copying GC freed 590268(22MB) AllocSpace objects, 17(404KB) LOS objects, 43% free, 25MB/44MB, paused 1.617ms,1.392ms total 263.916ms
+12-31 04:34:36.959  5171  5466 I PermissionControllerServiceImpl: Updating user sensitive for uid 10120
+12-31 04:34:36.962  1110  2613 W GLSUser : [AppCertManager] Exception while requesting key:
+12-31 04:34:36.962  1110  2613 W GLSUser : java.io.IOException: Invalid device key response.
+12-31 04:34:36.962  1110  2613 W GLSUser : 	at oub.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):40)
+12-31 04:34:36.962  1110  2613 W GLSUser : 	at otz.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-31 04:34:36.962  1110  2613 W GLSUser : 	at otz.ek(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-31 04:34:36.962  1110  2613 W GLSUser : 	at gzc.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-31 04:34:36.962  1110  2613 W GLSUser : 	at android.os.Binder.transact(Binder.java:1164)
+12-31 04:34:36.962  1110  2613 W GLSUser : 	at aumo.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-31 04:34:36.962  1110  2613 W GLSUser : 	at android.os.Binder.transact(Binder.java:1164)
+12-31 04:34:36.962  1110  2613 W GLSUser : 	at aoey.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-31 04:34:36.962  1110  2613 W GLSUser : 	at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-31 04:34:36.962  1110  2613 W GLSUser : 	at android.os.Binder.execTransact(Binder.java:1244)
+12-31 04:34:36.963  1110  2613 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-31 04:34:36.965  1142  1196 I CategoryMixin: Tile removed: com.google.android.gms/.location.settings.DrivingBehaviorPlatformSettingsActivity
+12-31 04:34:36.966  3326  3387 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of atsi@ca650a2
+12-31 04:34:36.969  1541  1897 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 2 candidates
+12-31 04:34:36.974  1541  1897 I SP      : Scheduling: download registered, 0 started, 0 paused, 5 scheduled, 5 pending: manifests:kc_tflite_model-20220919 * {W:b:u:l, bg}, manifests:content_cache-2022112214 * {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 * {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f * {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en * {m:b:u:l, bg}
+12-31 04:34:36.975  3866  5650 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-31 04:34:36.981  1330  1330 D LT_ClntIntrcptrFctryV12: Spatula header: CjYKFmNvbS5nb29nbGUuYW5kcm9pZC5nbXMaHFdPSEVFejkwUWV3OUxDY0NjS0ZJQXRwSHVnND0YwfL7nu6fqKE9
+12-31 04:34:36.987  1541  1897 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 4 candidates
+12-31 04:34:36.988  1705  2841 W MDD     : MDDManager Failed to init shared file metadata.
+12-31 04:34:36.990  1541  1897 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 2 candidates
+12-31 04:34:36.998  1040  1040 D CarrierSvcBindHelper: onPackageModified: com.google.android.gms
+12-31 04:34:36.999  1040  1040 D CarrierSvcBindHelper: No carrier app for: 0
+12-31 04:34:37.011  1040  1040 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gms
+12-31 04:34:37.014  1705  2841 E MicroModelsUtil: Hotword file group is null with group name: hotword_model_en-US_okg, locale: en-US
+12-31 04:34:37.015  1705  2916 I A       : Using proto config with mendel
+12-31 04:34:37.015  1705  2916 I A       : Using proto config with mendel
+12-31 04:34:37.016  1705  2916 I HotwordService: Model ID:
+12-31 04:34:37.027  1705  2916 I HotwordService: hotwordModelLocation is null true, locale is en-US, re-mapped Chinese locale
+12-31 04:34:37.027  1705  2916 I A       : Using proto config with mendel
+12-31 04:34:37.027  1705  2916 I A       : Using proto config with mendel
+12-31 04:34:37.027  1705  2916 I A       : Using proto config with mendel
+12-31 04:34:37.027  1705  2916 I A       : Merging legacy hotword config map with new proto.
+12-31 04:34:37.027  1705  2916 I A       : Skipping. Expected model: 1 Found: 2
+12-31 04:34:37.027  1705  2916 I A       : Skipping. Expected model: 1 Found: 2
+12-31 04:34:37.027  1705  2916 I A       : Skipping. Expected model: 1 Found: 2
+12-31 04:34:37.027  1705  2916 I A       : Adding from config to map. Locale: ro-RO modelPrefix: okgoogle Location:b051c93dce7bb4dcb5d9ddcbbb2ca760Test isSpeakerIdSupported: false
+12-31 04:34:37.027  1705  2916 I A       : Skipping. Expected model: 1 Found: 2
+12-31 04:34:37.039  1330  3592 I PeopleGalProvider: Gal directories started.
+12-31 04:34:37.039  1330  3592 I PeopleGalProvider: Method 1 completed.
+12-31 04:34:37.039  1330  3592 I PeopleGalProvider: Method 1 finished successfully.
+12-31 04:34:37.043  5171  5302 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-31 04:34:37.044  1705  2916 I A       : Using proto config with mendel
+12-31 04:34:37.044  1705  2916 I A       : Using proto config with mendel
+12-31 04:34:37.045  1705  2916 I A       : Using proto config with mendel
+12-31 04:34:37.045  1705  2916 I A       : Merging legacy hotword config map with new proto.
+12-31 04:34:37.045  1705  2916 I A       : Skipping. Expected model: 1 Found: 2
+12-31 04:34:37.045  1705  2916 I A       : Skipping. Expected model: 1 Found: 2
+12-31 04:34:37.045  1705  2916 I A       : Skipping. Expected model: 1 Found: 2
+12-31 04:34:37.045  1705  2916 I A       : Adding from config to map. Locale: ro-RO modelPrefix: okgoogle Location:b051c93dce7bb4dcb5d9ddcbbb2ca760Test isSpeakerIdSupported: false
+12-31 04:34:37.046  1705  2916 I A       : Skipping. Expected model: 1 Found: 2
+12-31 04:34:37.050  1142  1142 D TopLevelHighlightMixin: Menu key: top_level_network
+12-31 04:34:37.050  1142  1142 D TopLevelHighlightMixin: reloadHighlightMenuKey, pref key: top_level_network
+12-31 04:34:37.053  1142  1142 D ActivityEmbeddingUtils: isFlagEnabled = true
+12-31 04:34:37.053  1142  1142 D ActivityEmbeddingUtils: isSplitSupported = true
+12-31 04:34:37.063  1110  4856 I SemanticLocation: [MDD] ModelBundleMetadata: File not found [CONTEXT service_id=173 ]
+12-31 04:34:37.063  1110  4856 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:714)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:245)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:245)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:245)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at bzxt.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at bzxd.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at cadb.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:7810)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-31 04:34:37.063  1110  4856 I SemanticLocation: 	... 14 more
+12-31 04:34:37.065  1635  2266 E GsaVoiceInteractionSrv: modelLocation is null: true isAlwaysOnEnabled is false: true isFromAnyScreenEnabled is false: true
+12-31 04:34:37.070  1635  2266 E HwDetectorWithState: a: 3
+12-31 04:34:37.071  1635  2266 I GsaVoiceInteractionSrv: #checkDspStatus
+12-31 04:34:37.072  1635  2266 I BistoHotwordHelper: setting speaker id present: false
+12-31 04:34:37.076  1635  2266 I BistoHotwordHelper: setting hotword model of size: 0 bytes
+12-31 04:34:37.076  1635  2266 I BistoHotwordHelper: setting modeltype: Ok Google
+12-31 04:34:37.077  1635  2266 I BistoHotwordHelper: setHotwordVoiceLocale: prev: en-US, new: en-US
+12-31 04:34:37.083  1705  2510 W SessionLifecycleManager: Client : AttachedClient[7500467993045968, ClientConfig[mFlags=[40000088001] mSuggestFlags=[0] mClientId=HOTWORD_SERVICE mSessionType=search publicSearchServiceCallerUid=-1]] has no associated SessionController
+12-31 04:34:37.084  1705  2510 W SearchServiceCore: Abort, client detached.
+12-31 04:34:37.084  1705  2510 W SearchServiceCore: Abort, client detached.
+12-31 04:34:37.095  1541  1897 I SP      : Scheduling: download registered, 0 started, 0 paused, 6 scheduled, 6 pending: manifests:kc_tflite_model-20220919 * {W:b:u:l, bg}, manifests:content_cache-2022112214 * {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 * {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f * {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en * {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 * {m:b:u:l, bg}
+12-31 04:34:37.096  1541  1897 I SP      : Syncing transformer_concept (2023011913) with slices: [2023011913_en], metadata: false
+12-31 04:34:37.096  1541  1897 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():68 DownloadSlicing#getSlices() : Locale = [en_US]
+12-31 04:34:37.101  1541  1897 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():125 DownloadSlicing#getSlices(): result {slices=[{delight:main_en_840_2022102600_1, m:*:*:*, fg}], last batch=true, sync metadata=false}
+12-31 04:34:37.101  1541  1897 I SP      : Syncing delight (2023020919) with slices: [{main_en_840_2022102600_1, m:*:*:*, fg}], metadata: false
+12-31 04:34:37.102  1541  1897 I SP      : Syncing transformer_expression (2023012522) with slices: [2023012316_en], metadata: false
+12-31 04:34:37.102  1541  1897 I SP      : Syncing ranking_model (20211120) with slices: [{gesture-ranking-20211120_163517, m:*:*:*, fg}], metadata: false
+12-31 04:34:37.120  1541  1897 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 5 candidates
+12-31 04:34:37.122  1541  1897 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 2 candidates
+12-31 04:34:37.146  1142  1142 D ActivityEmbeddingUtils: isFlagEnabled = true
+12-31 04:34:37.146  1142  1142 D ActivityEmbeddingUtils: isSplitSupported = true
+12-31 04:34:37.146  1142  1142 D ActivityEmbeddingUtils: isFlagEnabled = true
+12-31 04:34:37.146  1142  1142 D ActivityEmbeddingUtils: isSplitSupported = true
+12-31 04:34:37.146  1142  1142 D ActivityEmbeddingUtils: isFlagEnabled = true
+12-31 04:34:37.146  1142  1142 D ActivityEmbeddingUtils: isSplitSupported = true
+12-31 04:34:37.147  1142  1142 D ActivityEmbeddingUtils: isFlagEnabled = true
+12-31 04:34:37.147  1142  1142 D ActivityEmbeddingUtils: isSplitSupported = true
+12-31 04:34:37.147  1142  1142 D ActivityEmbeddingUtils: isFlagEnabled = true
+12-31 04:34:37.147  1142  1142 D ActivityEmbeddingUtils: isSplitSupported = true
+12-31 04:34:37.147  1142  1142 D ActivityEmbeddingUtils: isFlagEnabled = true
+12-31 04:34:37.147  1142  1142 D ActivityEmbeddingUtils: isSplitSupported = true
+12-31 04:34:37.157  1142  1142 D ActivityEmbeddingUtils: isFlagEnabled = true
+12-31 04:34:37.157  1142  1142 D ActivityEmbeddingUtils: isSplitSupported = true
+12-31 04:34:37.157  1142  1142 D ActivityEmbeddingUtils: isFlagEnabled = true
+12-31 04:34:37.157  1142  1142 D ActivityEmbeddingUtils: isSplitSupported = true
+12-31 04:34:37.157  1142  1142 D ActivityEmbeddingUtils: isFlagEnabled = true
+12-31 04:34:37.157  1142  1142 D ActivityEmbeddingUtils: isSplitSupported = true
+12-31 04:34:37.157  1142  1142 D ActivityEmbeddingUtils: isFlagEnabled = true
+12-31 04:34:37.157  1142  1142 D ActivityEmbeddingUtils: isSplitSupported = true
+12-31 04:34:37.157  1142  1142 D ActivityEmbeddingUtils: isFlagEnabled = true
+12-31 04:34:37.157  1142  1142 D ActivityEmbeddingUtils: isSplitSupported = true
+12-31 04:34:37.157  1142  1142 D ActivityEmbeddingUtils: isFlagEnabled = true
+12-31 04:34:37.157  1142  1142 D ActivityEmbeddingUtils: isSplitSupported = true
+12-31 04:34:37.157  1142  1142 D TopLevelSettings: Start waiting observers
+12-31 04:34:37.157  1142  1142 D TopLevelSettings: Stop waiting observers
+12-31 04:34:37.187  1110  5527 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-31 04:34:37.188  1142  1193 D EGL_emulation: app_time_stats: avg=162.12ms min=11.45ms max=3033.82ms count=22
+12-31 04:34:37.214  1541  1897 I SP      : Scheduling: download registered, 0 started, 0 paused, 7 scheduled, 7 pending: manifests:kc_tflite_model-20220919 * {W:b:u:l, bg}, manifests:content_cache-2022112214 * {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 * {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f * {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en * {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 * {m:b:u:l, bg}, transformer_concept:2023011913_en * {m:b:u:l, bg}
+12-31 04:34:37.214  1541  1897 I SP      : Syncing next-word-predictor (20230317) with slices: [tflite-nwp-be541314788c7304827a9710c3ac4edb], metadata: false
+12-31 04:34:37.217  1110  5527 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-31 04:34:37.232  1110  5527 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-31 04:34:37.238  1110  5590 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-31 04:34:37.264  1541  1897 I SP      : Scheduling job with delay of 0s for {m:b:u:l, fg}, 1 candidates
+12-31 04:34:37.311  1541  1541 I SuperpacksForegroundTaskService: SuperpacksForegroundTaskService.onStartCommand():41 SuperpacksForegroundTaskService.onStartCommand(): 1
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.lighter.android#com.google.android.gms failed
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at bwch.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at bwch.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at crqn.apply(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at dlny.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at dlnz.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at dlpk.execute(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at dlnv.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at dlnv.l(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at dlnv.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at dlrs.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at dlqs.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at dlrt.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at crqq.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at crri.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:37.321  1330  5540 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:1012)
+12-31 04:34:37.332  1541  1541 I SP      : ====> Starting job {m:b:u:l, fg}
+12-31 04:34:37.334  1541  1541 I JobSchedulerImpl: JobSchedulerImpl$TaskRunnerJobService.onStartJob():204 onStartJob(): mdd_download_task_unmetered_battery.
+12-31 04:34:37.334  1541  1541 I MDDTaskScheduler: MDDTaskScheduler$Runner.onRunTask():41 task mdd_download_task_unmetered_battery started
+12-31 04:34:37.334  1541  1541 I DownloadManager: DownloadManager.startDownload():471 start download of nebulae-lc-artifacts
+12-31 04:34:37.337  1541  1541 I SpBackgroundTask: SuperpacksBackgroundJobService.onStartJob():23 onStartJob: android.app.job.JobParameters@4823466
+12-31 04:34:37.338  1541  1541 I SP      : ====> Starting job {m:b:u:l, bg}
+12-31 04:34:37.338  1541  1541 I SpBackgroundTask: SuperpacksBackgroundJobService.onStartJob():23 onStartJob: android.app.job.JobParameters@44b93a7
+12-31 04:34:37.338  1541  1541 I SP      : ====> Starting job {W:b:u:l, bg}
+12-31 04:34:37.362  1541  1897 I SP      : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 8 pending: manifests:kc_tflite_model-20220919 {W:b:u:l, bg}, manifests:content_cache-2022112214 {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 {m:b:u:l, bg}, transformer_concept:2023011913_en {m:b:u:l, bg}, delight:main_en_840_2022102600_1 * {m:b:u:l, fg}
+12-31 04:34:37.378  1330  1400 I Icing   : Usage reports ok 2, Failed Usage reports 0, indexed 0, rejected 0
+12-31 04:34:37.381  1541  1541 I JobSchedulerImpl: JobSchedulerImpl$TaskRunnerJobService$Callback.onSuccess():379 Task: mdd_download_task_unmetered_battery successes.
+12-31 04:34:37.384  1541  1633 E MDDMetricsProcessor: MDDMetricsProcessor.processDownloadSuccess():87 nebulae-lc-artifacts is not requested
+12-31 04:34:37.386  1330  1400 W Icing   : No valid account for uploading user actions
+12-31 04:34:37.392   283  5657 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10120 0}
+12-31 04:34:37.394  1330  1400 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-31 04:34:37.395   283  5658 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-31 04:34:37.395   283  5659 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-31 04:34:37.396   283  5658 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x76df4a442350
+12-31 04:34:37.396   283  5658 I resolv  : doQuery: rcode=0, ancount=8, return value=264
+12-31 04:34:37.398  1110  3415 W .gms.persistent: Long monitor contention with owner lowpool[15] (4866) at void bytb.n(byps, byps, int)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6) waiters=0 in int bytb.l(bysm, aphn) for 180ms
+12-31 04:34:37.400   283  5659 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x76df3a447430
+12-31 04:34:37.400   283  5659 I resolv  : doQuery: rcode=0, ancount=8, return value=168
+12-31 04:34:37.402  1330  5467 D TrafficStats: tagSocket(142) with statsTag=0x30000408, statsUid=-1
+12-31 04:34:37.419  1330  5467 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-31 04:34:37.420  1541  1897 I SP      : Scheduling job with delay of 0s for {m:b:u:l, fg}, 1 candidates
+12-31 04:34:37.421  1541  1541 I SuperpacksForegroundTaskService: SuperpacksForegroundTaskService.onStartCommand():41 SuperpacksForegroundTaskService.onStartCommand(): 2
+12-31 04:34:37.425  1541  1897 I SP      : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 9 pending: manifests:kc_tflite_model-20220919 {W:b:u:l, bg}, manifests:content_cache-2022112214 {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 {m:b:u:l, bg}, transformer_concept:2023011913_en {m:b:u:l, bg}, delight:main_en_840_2022102600_1 * {m:b:u:l, fg}, transformer_expression:2023012316_en {m:b:u:l, bg}
+12-31 04:34:37.426  1330  5467 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:37.426  1330  5467 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:37.429  1110  4866 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 92 [CONTEXT service_id=218 ]
+12-31 04:34:37.430  1110  4866 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 30 uptime_millis: 30 exec_start_elapsed_seconds: 92 [CONTEXT service_id=218 ]
+12-31 04:34:37.436  1541  1897 I SP      : Scheduling job with delay of 0s for {m:b:u:l, fg}, 1 candidates
+12-31 04:34:37.437  1541  1541 I SuperpacksForegroundTaskService: SuperpacksForegroundTaskService.onStartCommand():41 SuperpacksForegroundTaskService.onStartCommand(): 3
+12-31 04:34:37.439  1541  1897 I SP      : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 10 pending: manifests:kc_tflite_model-20220919 {W:b:u:l, bg}, manifests:content_cache-2022112214 {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 {m:b:u:l, bg}, transformer_concept:2023011913_en {m:b:u:l, bg}, delight:main_en_840_2022102600_1 * {m:b:u:l, fg}, transformer_expression:2023012316_en {m:b:u:l, bg}, ranking_model:gesture-ranking-20211120_163517 {m:b:u:l, fg}
+12-31 04:34:37.452  1541  1897 I SP      : Scheduling: job start ({m:b:u:l, fg}), 1 started, 0 paused, 0 scheduled, 10 pending: manifests:kc_tflite_model-20220919 {W:b:u:l, bg}, manifests:content_cache-2022112214 {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 {m:b:u:l, bg}, transformer_concept:2023011913_en {m:b:u:l, bg}, delight:main_en_840_2022102600_1 @ * {m:b:u:l, fg}, transformer_expression:2023012316_en {m:b:u:l, bg}, ranking_model:gesture-ranking-20211120_163517 {m:b:u:l, fg}
+12-31 04:34:37.456  1110  4856 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService started execution. cause:5 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+12-31 04:34:37.457  1541  1897 I SP      : Scheduling: job start ({m:b:u:l, bg}), 0 started, 0 paused, 0 scheduled, 10 pending: manifests:kc_tflite_model-20220919 {W:b:u:l, bg}, manifests:content_cache-2022112214 {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 {m:b:u:l, bg}, transformer_concept:2023011913_en {m:b:u:l, bg}, delight:main_en_840_2022102600_1 @ {m:b:u:l, fg}, transformer_expression:2023012316_en {m:b:u:l, bg}, ranking_model:gesture-ranking-20211120_163517 {m:b:u:l, fg}
+12-31 04:34:37.457  1541  1897 I SP      : <==== Finishing job {m:b:u:l, bg}, 119 ms. elapsed since start
+12-31 04:34:37.459  1541  1897 I SP      : Scheduling: job start ({W:b:u:l, bg}), 0 started, 0 paused, 0 scheduled, 10 pending: manifests:kc_tflite_model-20220919 {W:b:u:l, bg}, manifests:content_cache-2022112214 {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 {m:b:u:l, bg}, transformer_concept:2023011913_en {m:b:u:l, bg}, delight:main_en_840_2022102600_1 @ {m:b:u:l, fg}, transformer_expression:2023012316_en {m:b:u:l, bg}, ranking_model:gesture-ranking-20211120_163517 {m:b:u:l, fg}
+12-31 04:34:37.459  1541  1897 I SP      : <==== Finishing job {W:b:u:l, bg}, 120 ms. elapsed since start
+12-31 04:34:37.464  1110  4866 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService finished executing. cause:5 result: 1 elapsed_millis: 12 uptime_millis: 12 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+12-31 04:34:37.476  1110  4856 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService started execution. cause:5 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+12-31 04:34:37.477  1541  1897 I SP      : Scheduling: download registered, 0 started, 0 paused, 0 scheduled, 11 pending: manifests:kc_tflite_model-20220919 {W:b:u:l, bg}, manifests:content_cache-2022112214 {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 {m:b:u:l, bg}, transformer_concept:2023011913_en {m:b:u:l, bg}, delight:main_en_840_2022102600_1 @ {m:b:u:l, fg}, transformer_expression:2023012316_en {m:b:u:l, bg}, ranking_model:gesture-ranking-20211120_163517 {m:b:u:l, fg}, next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb {m:b:u:l, bg}
+12-31 04:34:37.477  1541  1897 I SP      : Requesting download of URL https://dl.google.com/gboard/klp/dict/en-840/en-840_d3_2022102600_7pl011ntk-hwpe7_main.dict to main_en_840_2022102600_1.fst-decompress.fetched (constraints: m:b:u:l)
+12-31 04:34:37.479  1110  4866 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService finished executing. cause:5 result: 1 elapsed_millis: 5 uptime_millis: 5 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+12-31 04:34:37.483   283  5661 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10130 0}
+12-31 04:34:37.490   283  5662 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-31 04:34:37.490   283  5662 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x76df4a441390
+12-31 04:34:37.490   283  5662 I resolv  : doQuery: rcode=0, ancount=8, return value=255
+12-31 04:34:37.490   283  5663 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-31 04:34:37.495  1330  5467 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-31 04:34:37.496  1330  5467 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:37.496  1330  5467 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:37.499  1110  5598 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService started execution. cause:5 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+12-31 04:34:37.506  1110  4866 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService finished executing. cause:5 result: 1 elapsed_millis: 11 uptime_millis: 11 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+12-31 04:34:37.512   283  5663 I resolv  : res_nsend: used send_dg 159 terrno: 0
+12-31 04:34:37.513   283  5663 I resolv  : doQuery: rcode=0, ancount=8, return value=159
+12-31 04:34:37.515  1541  5660 D TrafficStats: tagSocket(137) with statsTag=0xffffffff, statsUid=-1
+12-31 04:34:37.525  1110  5598 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+12-31 04:34:37.534  1541  5660 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-31 04:34:37.534  1541  5660 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-31 04:34:37.534  1541  5660 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setUseSessionTickets(Z)V (max-target-q, reflection, denied)
+12-31 04:34:37.535  1541  5660 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-31 04:34:37.535  1541  5660 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-31 04:34:37.535  1541  5660 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setHostname(Ljava/lang/String;)V (max-target-q, reflection, denied)
+12-31 04:34:37.535  1541  5660 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
+12-31 04:34:37.535  1541  5660 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setAlpnProtocols([B)V (max-target-q, reflection, denied)
+12-31 04:34:37.557  3551  3568 I RemoteProvisioningService: Notify key generated ping for secLevel: 1
+12-31 04:34:37.558  3551  3568 I RemoteProvisioner: Pool status 6, 5, 0, 6
+12-31 04:34:37.558  3551  3568 I RemoteProvisioningService: Pool status.
+12-31 04:34:37.558  3551  3568 I RemoteProvisioningService: Total: 6
+12-31 04:34:37.558  3551  3568 I RemoteProvisioningService: Attested: 6
+12-31 04:34:37.558  3551  3568 I RemoteProvisioningService: Unassigned: 5
+12-31 04:34:37.558  3551  3568 I RemoteProvisioningService: Expiring: 0
+12-31 04:34:37.558  3551  3568 I RemoteProvisioningService.KeyPoolStats: Sufficient keys are available, no CSR needed.
+12-31 04:34:37.558  3551  3568 I RemoteProvisioningService: No provisioning needed.
+12-31 04:34:37.564  1110  4866 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 43 uptime_millis: 43 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+12-31 04:34:37.567  1541  5660 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (max-target-q,core-platform-api, reflection, denied)
+12-31 04:34:37.567  1541  5660 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->getAlpnSelectedProtocol()[B (max-target-q, reflection, denied)
+12-31 04:34:37.577   283  5667 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10120 0}
+12-31 04:34:37.577  2944  3603 D TrafficStats: tagSocket(112) with statsTag=0x1809, statsUid=-1
+12-31 04:34:37.578  2944  3603 D TrafficStats: tagSocket(112) with statsTag=0x1809, statsUid=-1
+12-31 04:34:37.579  2944  3603 D TrafficStats: tagSocket(112) with statsTag=0x1809, statsUid=-1
+12-31 04:34:37.579  1110  5598 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+12-31 04:34:37.582  1330  4918 I Pay     : Device does not support HCE. [CONTEXT service_id=198 ]
+12-31 04:34:37.584  1110  4866 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 9 uptime_millis: 9 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+12-31 04:34:37.605  1110  5598 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+12-31 04:34:37.606  1110  4866 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 14 uptime_millis: 14 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+12-31 04:34:37.614  2944  3603 D EGL_emulation: eglCreateContext: 0x711968596750: maj 3 min 0 rcv 3
+12-31 04:34:37.631  1330  5467 I Checkin : [CheckinRequestProcessor] updateCheckinIdTokenFileFromResponse, Reading existing AID
+12-31 04:34:37.639  1330  5467 I Checkin : [CheckinRequestProcessor] Default Task : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
+12-31 04:34:37.654  1110  5598 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 94 [CONTEXT service_id=218 ]
+12-31 04:34:37.661  1330  5467 I Checkin : [CheckinOperation] Checkin Operation finished with result: SUCCESS finish time: 94051.
+12-31 04:34:37.669  1110  5297 I TapAndPay: Disabling TapAndPay HCE service [CONTEXT service_id=79 ]
+12-31 04:34:37.671  1330  4918 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-31 04:34:37.671  1330  4918 W Pay     : No account found on the task or the device. Notification task will not be rescheduled. [CONTEXT service_id=198 ]
+12-31 04:34:37.673  1110  4856 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 43 uptime_millis: 43 exec_start_elapsed_seconds: 94 [CONTEXT service_id=218 ]
+12-31 04:34:37.716  1110  5598 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 94 [CONTEXT service_id=218 ]
+12-31 04:34:37.720  1110  5297 I TapAndPay: Disabling TapAndPay HCE service [CONTEXT service_id=79 ]
+12-31 04:34:37.727  1110  4856 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 26 uptime_millis: 26 exec_start_elapsed_seconds: 94 [CONTEXT service_id=218 ]
+12-31 04:34:37.731  2944  3603 W SystemServiceRegistry: No service published for: persistent_data_block
+12-31 04:34:37.779  1110  4856 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 94 [CONTEXT service_id=218 ]
+12-31 04:34:37.791  1110  5297 I TapAndPay: Disabling TapAndPay HCE service [CONTEXT service_id=79 ]
+12-31 04:34:37.792  1330  4918 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-31 04:34:37.792  1330  4918 E Pay     : [Migration operation] Active tapandpay account not found! [CONTEXT service_id=198 ]
+12-31 04:34:37.816  1330  4918 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-31 04:34:37.864  1330  4918 I Pay     : Attempting migration; GP2 not installed. [CONTEXT service_id=198 ]
+12-31 04:34:37.917  1330  4918 I Pay     : Attempting migration; GP2 not installed. [CONTEXT service_id=198 ]
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.gms.lockbox failed
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: 	at bwch.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: 	at bwch.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: 	at com.google.android.gms.lockbox.LockboxIntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-31 04:34:37.924  1110  4703 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:1012)
+12-31 04:34:37.927  2944  3603 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-31 04:34:37.927  2944  3603 W libc    : Access denied finding property "service.adb.tls.port"
+12-31 04:34:37.923  2944  2944 W binder:2944_5: type=1400 audit(0.0:50): avc: denied { read } for name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=269 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-31 04:34:37.937  1110  5598 I LockboxIntentOp: Completed task: true [CONTEXT service_id=26 ]
+12-31 04:34:37.923  2944  2944 W binder:2944_5: type=1400 audit(0.0:51): avc: denied { read } for name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=61 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-31 04:34:37.955  1330  4918 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-31 04:34:37.955  1330  4918 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-31 04:34:37.955  1330  4918 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-31 04:34:37.955  1330  4918 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-31 04:34:37.955  1330  4918 I Pay     : [SeTosMigration] walletJpEligibility is not enabled [CONTEXT service_id=198 ]
+12-31 04:34:37.962  1330  4918 I Pay     : Wallet install state NOT_INSTALLED [CONTEXT service_id=198 ]
+12-31 04:34:37.962  1330  4918 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-31 04:34:37.973  1110  4866 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 206 uptime_millis: 206 exec_start_elapsed_seconds: 94 [CONTEXT service_id=218 ]
+12-31 04:34:37.980  1110  2133 E bwfc    : Phenotype API error. Event # edax@53c23740, EventCode: 5 [CONTEXT service_id=51 ]
+12-31 04:34:37.980  1110  2133 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.apps.messaging#com.google.android.apps.messaging(change count changed - expected 3  but was 2)
+12-31 04:34:37.980  1110  2133 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-31 04:34:37.980  1110  2133 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:37.980  1110  2133 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-31 04:34:37.980  1110  2133 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:37.980  1110  2133 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-31 04:34:37.980  1110  2133 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-31 04:34:37.980  1110  2133 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:37.980  1110  2133 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 04:34:37.980  1110  2133 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-31 04:34:37.980  1110  2133 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-31 04:34:37.980  1110  2133 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-31 04:34:37.980  1110  2133 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:37.980  1110  2133 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-31 04:34:37.983  1110  2133 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-31 04:34:37.983  1110  2133 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.apps.messaging#com.google.android.apps.messaging(change count changed - expected 3  but was 2), resolution=null}]
+12-31 04:34:37.983  1110  2133 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 04:34:37.983  1110  2133 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:37.983  1110  2133 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-31 04:34:37.983  1110  2133 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-31 04:34:37.983  1110  2133 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:37.983  1110  2133 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 04:34:37.983  1110  2133 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-31 04:34:37.983  1110  2133 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-31 04:34:37.983  1110  2133 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-31 04:34:37.983  1110  2133 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:37.983  1110  2133 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-31 04:34:37.984  3326  3445 W PhenotypeFlagCommitter: Committing snapshot for com.google.android.apps.messaging#com.google.android.apps.messaging failed, retrying
+12-31 04:34:37.999  1110  2129 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(7, com.google.lighter.android#com.google.android.gms) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-31 04:34:38.003  1330  1330 I LT_PhenotypeApiImplV12: Phenotype registration succeeded
+12-31 04:34:38.010  1110  2613 E GmsTaskScheduler: sendWakeUpEvent called on SchedulerClientBroadcastStrategy
+12-31 04:34:38.243  1110  2133 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.gms.people) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-31 04:34:38.244  1110  2129 E bwfc    : Phenotype API error. Event # edax@8de02546, EventCode: 5 [CONTEXT service_id=51 ]
+12-31 04:34:38.244  1110  2129 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.inputmethod.latin#com.google.android.inputmethod.latin(change count changed - expected 2  but was 1)
+12-31 04:34:38.244  1110  2129 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-31 04:34:38.244  1110  2129 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:38.244  1110  2129 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-31 04:34:38.244  1110  2129 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:38.244  1110  2129 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-31 04:34:38.244  1110  2129 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-31 04:34:38.244  1110  2129 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:38.244  1110  2129 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 04:34:38.244  1110  2129 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-31 04:34:38.244  1110  2129 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-31 04:34:38.244  1110  2129 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-31 04:34:38.244  1110  2129 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:38.244  1110  2129 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-31 04:34:38.245  1110  2129 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-31 04:34:38.245  1110  2129 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.inputmethod.latin#com.google.android.inputmethod.latin(change count changed - expected 2  but was 1), resolution=null}]
+12-31 04:34:38.245  1110  2129 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 04:34:38.245  1110  2129 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:38.245  1110  2129 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-31 04:34:38.245  1110  2129 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-31 04:34:38.245  1110  2129 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:38.245  1110  2129 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 04:34:38.245  1110  2129 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-31 04:34:38.245  1110  2129 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-31 04:34:38.245  1110  2129 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-31 04:34:38.245  1110  2129 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:38.245  1110  2129 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-31 04:34:38.270  1110  2133 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.westworld) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-31 04:34:38.335  1330  4084 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.platformconfigurator.PackageUpdateIntentOperation for action android.intent.action.PACKAGE_CHANGED (2662) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 10.015s
+12-31 04:34:38.335  1110  2129 E bwfc    : Phenotype API error. Event # edax@bc6e8d26, EventCode: 5 [CONTEXT service_id=51 ]
+12-31 04:34:38.335  1110  2129 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.googlequicksearchbox(change count changed - expected 2  but was 1)
+12-31 04:34:38.335  1110  2129 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-31 04:34:38.335  1110  2129 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:38.335  1110  2129 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-31 04:34:38.335  1110  2129 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:38.335  1110  2129 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-31 04:34:38.335  1110  2129 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-31 04:34:38.335  1110  2129 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:38.335  1110  2129 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 04:34:38.335  1110  2129 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-31 04:34:38.335  1110  2129 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-31 04:34:38.335  1110  2129 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-31 04:34:38.335  1110  2129 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:38.335  1110  2129 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-31 04:34:38.335  1110  2129 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-31 04:34:38.335  1110  2129 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.googlequicksearchbox(change count changed - expected 2  but was 1), resolution=null}]
+12-31 04:34:38.335  1110  2129 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 04:34:38.335  1110  2129 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:38.335  1110  2129 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-31 04:34:38.335  1110  2129 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-31 04:34:38.335  1110  2129 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 04:34:38.335  1110  2129 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 04:34:38.335  1110  2129 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-31 04:34:38.335  1110  2129 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-31 04:34:38.335  1110  2129 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-31 04:34:38.335  1110  2129 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 04:34:38.335  1110  2129 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-31 04:34:38.336  1705  2157 E A       : Failed to commit flags to Phenotype. Stale snapshot for com.google.android.googlequicksearchbox(change count changed - expected 2  but was 1) (29501)
+12-31 04:34:38.340  1705  2510 W SearchServiceCore: Abort, client detached.
+12-31 04:34:38.377  3326  3391 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 04:34:38.378  1330  5519 I MS_Utils: version of com.google.android.apps.maps = 1067529190
+12-31 04:34:38.390  1330  1330 D CompatibilityChangeReporter: Compat change id reported: 119147584; UID 10120; state: ENABLED
+12-31 04:34:38.420  1110  5297 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:38.440  1565  1679 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 04:34:38.457  1330  5468 I MS_Utils: version of com.google.android.apps.maps = 1067529190
+12-31 04:34:38.467  1330  1400 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-31 04:34:38.481  1110  5297 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:38.484  1110  5297 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:38.514  3326  3385 I BugleRcsProvisioning: BugleSystemBindingManager: onBuglePhenotypeFlagChanged
+12-31 04:34:38.523  3326  3445 W BugleAction: Null config in BugleSharedPrefs
+12-31 04:34:38.523  3326  3445 W BugleAction: Failed to get msisdn from Bugle
+12-31 04:34:38.544  3326  3372 I BugleRcsEngine: [44] bejl.run: SystemBindingManager: SystemBinding enabled: false
+12-31 04:34:38.544  3326  3372 I BugleRcsEngine: [44] bejm.b: System Binding updated
+12-31 04:34:38.545  3326  3370 W BugleRcsEngine: [43] bemz.x: Unable to send diagnostic log
+12-31 04:34:38.559  3442  3598 I CarrierServices: [40] fxv.d: Received Provisioning Event: [Bugle information (100)]
+12-31 04:34:38.561  3442  3598 I CarrierServices: [40] fxv.d: JibeService is running, passing event to provisioning engine.
+12-31 04:34:38.563  3442  3598 I CarrierServices: [40] fgw.f: Handling Provisioning Event: [Bugle information (100)]
+12-31 04:34:38.569  3326  3386 W BugleRcsEngine: [51] bgdi.e: RcsProvisioningManager: ProvisioningEngineAdapter not found for SIM redacted-pii:sim_id[chars:20,last3:897]
+12-31 04:34:38.570  3442  3598 I CarrierServices: [40] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-31 04:34:38.584  1330  2983 W gle.android.gms: Long monitor contention with owner highpool[3] (3245) at void asab.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5) waiters=0 in void asab.run() for 102ms
+12-31 04:34:38.597  1330  5111 E WorkSourceUtil: Could not find package: com.google.android.gms.westworld
+12-31 04:34:38.628  3442  3598 I CarrierServices: [40] fjp.y: Bugle is default SMS app: true
+12-31 04:34:38.658   283   356 I netd    : tetherGetStats() -> {[]} <10.69ms>
+12-31 04:34:38.671  3442  3598 I CarrierServices: [40] fhf.b: Bugle has minimum required RCS permissions: true
+12-31 04:34:38.675   283   356 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.72ms>
+12-31 04:34:38.676   283   356 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.62ms>
+12-31 04:34:38.678   283   356 I netd    : bandwidthSetGlobalAlert(2097152) <0.12ms>
+12-31 04:34:38.695   482   821 D NetworkStatsObservers: Unregistering RequestInfo from pid/uid:482/1000(android) for DataUsageRequest [ requestId=9, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3434695 ] accessLevel:3
+12-31 04:34:38.696   482   756 D NetworkStatsObservers: Registering observer for RequestInfo from pid/uid:482/1000(android) for DataUsageRequest [ requestId=10, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3431460 ] accessLevel:3
+12-31 04:34:38.762   482   482 W system_server: Long monitor contention with owner binder:482_2 (574) at boolean com.android.server.job.JobSchedulerService.isBatteryCharging()(JobSchedulerService.java:3423) waiters=0 in void com.android.server.job.JobSchedulerService$JobHandler.handleMessage(android.os.Message) for 181ms
+12-31 04:34:38.801  3442  3598 I CarrierServices: [40] fjp.x: Rcs is enabled from user settings: true
+12-31 04:34:38.811  3442  3889 I CarrierServices: [62] fjp.f: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
+12-31 04:34:38.817  3326  3445 W BugleRcsEngine: [71] RcsProfileService.g: Result is null when getting value for id:4
+12-31 04:34:38.819   283   356 I netd    : tetherGetStats() -> {[]} <0.34ms>
+12-31 04:34:38.822  3326  3445 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -2
+12-31 04:34:38.823  3326  3445 I Bugle   : TelephonyManagerFactory: Returning per-subscription TelephonyManager (>= N) subscription{id:-1}
+12-31 04:34:38.823  3326  3340 I .apps.messaging: Method exceeds compiler instruction limit: 21884 in java.lang.Object uwq.i()
+12-31 04:34:38.831   283   356 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.39ms>
+12-31 04:34:38.832   283   356 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.32ms>
+12-31 04:34:38.833  3481  3575 I BugleRcsEngine: [48] bgck.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-31 04:34:38.837  3481  4494 W BugleRcsEngine: [71] bemz.x: Unable to send diagnostic log
+12-31 04:34:38.840  3326  3384 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: onCsLibPhenotypeUpdated
+12-31 04:34:38.841  3481  3575 I BugleRcsEngine: [48] bgfx.B: Bugle is default SMS app: true
+12-31 04:34:38.842  3481  3575 I BugleRcsEngine: [48] bgck.b: Bugle has minimum required RCS permissions: true
+12-31 04:34:38.845  1110  5605 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:38.860  3326  3445 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -2
+12-31 04:34:38.862  3481  3575 I BugleRcsEngine: [48] bgfx.A: Rcs is enabled from user settings: true
+12-31 04:34:38.863  1110  5605 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:38.865  3326  3445 I BugleBackup: Registering preference change listener for "buglesub_-1".
+12-31 04:34:38.865  3326  3445 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -2
+12-31 04:34:38.868  1110  5605 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:38.892  1330  5468 I MS_Utils: version of com.google.android.apps.maps = 1067529190
+12-31 04:34:38.894  1330  5115 I MS_Utils: version of com.google.android.apps.maps = 1067529190
+12-31 04:34:38.935  3326  3386 I BugleRcsProvisioning: BugleSystemBindingManager: onBuglePhenotypeFlagChanged
+12-31 04:34:38.939  1330  1400 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-31 04:34:38.948  1142  1193 D EGL_emulation: app_time_stats: avg=349.73ms min=22.35ms max=1587.47ms count=5
+12-31 04:34:38.983  3442  5672 I CarrierServices: [68] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-31 04:34:38.996  3442  3762 W CarrierServices: [58] dta.w: Unable to send diagnostic log
+12-31 04:34:38.999  3326  3370 W BugleAction: Null config in BugleSharedPrefs
+12-31 04:34:38.999  3326  3370 W BugleAction: Failed to get msisdn from Bugle
+12-31 04:34:39.005  3326  3384 I BugleRcsProvisioning: RcsProvisioningTrigger: onCsLibPhenotypeUpdated, enableProvisioningTaskInBugle = false
+12-31 04:34:39.013  3442  5672 I CarrierServices: [68] fjp.y: Bugle is default SMS app: true
+12-31 04:34:39.019  1110  1408 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.adservices) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-31 04:34:39.020  3326  3384 I BugleRcsProvisioning: RcsProvisioningTrigger: updateRcsAvailability : hint = CSLIB_PHENOTYPE_UPDATE
+12-31 04:34:39.024  3442  5672 I CarrierServices: [68] fhf.b: Bugle has minimum required RCS permissions: true
+12-31 04:34:39.024  3442  5672 I CarrierServices: [68] fjp.x: Rcs is enabled from user settings: true
+12-31 04:34:39.037  3326  3375 I BugleRcsEngine: [45] bejl.run: SystemBindingManager: SystemBinding enabled: false
+12-31 04:34:39.038  3326  3375 I BugleRcsEngine: [45] bejm.b: System Binding updated
+12-31 04:34:39.082  3326  3384 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityAsync, hint: CSLIB_PHENOTYPE_UPDATE
+12-31 04:34:39.082  3326  3384 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: swapAvailabilityUpdater, provisioningTaskInBugle: false, activeRcsAvailabilityUpdater: anft
+12-31 04:34:39.084  3326  3384 I BugleRcs: RcsAvailabilityUpdaterRemote: postUpdateRcsAvailability, hint: CSLIB_PHENOTYPE_UPDATE
+12-31 04:34:39.084  3326  3384 I BugleRcs: RcsAvailabilityUpdaterRemote: updateRcsAvailabilityAsync, hint: CSLIB_PHENOTYPE_UPDATE
+12-31 04:34:39.091  3326  3384 W BugleRcsEngine: [49] bfvz.c: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-31 04:34:39.112  3326  3384 I BugleRcsProvisioning: RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-31 04:34:39.116  3326  3390 W BugleRcsEngine: [55] bfvz.c: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-31 04:34:39.116  3326  3390 I BugleRcsEngine: [55] vex.run: Provisioning task in Bugle is disabled by P/H flag
+12-31 04:34:39.119  3326  3372 I BugleRcs: RcsAvailabilityUpdaterRemote: updateRcsAvailabilityAsync, trivialAvailability: null
+12-31 04:34:39.120  3326  3425 I BugleRcsProvisioning: BugleSystemBindingManager: onBuglePhenotypeFlagChanged
+12-31 04:34:39.120  3442  3598 I CarrierServices: [40] fhf.b: Config state is not ACCEPTED, provisioning still in progress
+12-31 04:34:39.120  3442  3598 I CarrierServices: [40] fhf.b: RcsAvailabilityManager: Rcs Availability still DISABLED_VIA_GSERVICES (RCS is disabled for this carrier by Google)
+12-31 04:34:39.121  3326  3375 I BugleRcsEngine: [45] bejl.run: SystemBindingManager: SystemBinding enabled: false
+12-31 04:34:39.124  3326  3375 I BugleRcsEngine: [45] bejm.b: System Binding updated
+12-31 04:34:39.124  3326  3384 I BugleRcsEngine: [49] bejl.run: SystemBindingManager: SystemBinding enabled: false
+12-31 04:34:39.124  3326  3384 I BugleRcsEngine: [49] bejm.b: System Binding updated
+12-31 04:34:39.129  3326  3392 W BugleRcsEngine: [57] bemz.x: Unable to send diagnostic log
+12-31 04:34:39.129  3326  3369 I BugleRcsEngine: [42] bejl.run: SystemBindingManager: SystemBinding enabled: false
+12-31 04:34:39.129  3326  3392 W BugleRcsEngine: [57] bemz.x: Unable to send diagnostic log
+12-31 04:34:39.129  3326  3369 I BugleRcsEngine: [42] bejm.b: System Binding updated
+12-31 04:34:39.130  3326  3375 I BugleRcsEngine: [45] bejl.run: SystemBindingManager: SystemBinding enabled: false
+12-31 04:34:39.130  3326  3375 I BugleRcsEngine: [45] bejm.b: System Binding updated
+12-31 04:34:39.130  3326  3392 W BugleRcsEngine: [57] bemz.x: Unable to send diagnostic log
+12-31 04:34:39.132  1110  1369 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:39.135  3481  3575 I BugleRcsEngine: [48] bgck.b: Config state is not ACCEPTED, provisioning still in progress
+12-31 04:34:39.136  3481  3575 I BugleRcsEngine: [48] bgck.b: RcsAvailabilityManager: Rcs Availability still DISABLED_VIA_GSERVICES (RCS is disabled for this carrier by Google)
+12-31 04:34:39.136  3481  3575 I BugleRcsEngine: [48] bfym.s: ProvisioningEngineManager: onCsLibPhenotypeUpdated, provisioningTaskInBugleEnabled = false, currentProvisioningStrategy = bgcb
+12-31 04:34:39.150  3326  3389 W BugleRcsEngine: [54] bemz.x: Unable to send diagnostic log
+12-31 04:34:39.154  1330  1400 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-31 04:34:39.159  1110  1369 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:39.162  1110  1369 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:39.169  3326  3372 I BugleRcs: RcsAvailabilityUpdaterRemote: getRcsAvailabilityFromSignupServiceAsync
+12-31 04:34:39.171  3326  3446 W BugleAction: Null config in BugleSharedPrefs
+12-31 04:34:39.171  3326  3446 W BugleAction: Failed to get msisdn from Bugle
+12-31 04:34:39.173  3442  3598 I CarrierServices: [40] fxv.d: Received Provisioning Event: [Bugle information (100)]
+12-31 04:34:39.173  3442  3598 I CarrierServices: [40] fxv.d: JibeService is running, passing event to provisioning engine.
+12-31 04:34:39.173  3442  3598 I CarrierServices: [40] fgw.f: Handling Provisioning Event: [Bugle information (100)]
+12-31 04:34:39.173  3442  3598 I CarrierServices: [40] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-31 04:34:39.233  3326  3390 I RcsClientLib: Connecting SignupService
+12-31 04:34:39.233  3326  3445 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -2
+12-31 04:34:39.234  3326  3445 W Bugle   : SubscriptionUtilsAsOfLMR1: getSelfRawNumber: subInfo is null for subscription{id:-1}
+12-31 04:34:39.245  3442  3889 I CarrierServices: [62] fjp.f: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
+12-31 04:34:39.245  3326  3370 W BugleRcsEngine: [43] RcsProfileService.g: Result is null when getting value for id:4
+12-31 04:34:39.245  3326  3370 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -2
+12-31 04:34:39.245  3326  3370 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -2
+12-31 04:34:39.245  3326  3370 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -2
+12-31 04:34:39.246  3326  3370 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -2
+12-31 04:34:39.246  3326  3370 W Bugle   : SubscriptionUtilsAsOfLMR1: getSelfRawNumber: subInfo is null for subscription{id:-1}
+12-31 04:34:39.252  3326  5677 W BugleRcsEngine: [176] bemz.x: Unable to send diagnostic log
+12-31 04:34:39.284  1541  1633 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdownVoiceInternal():95 shutdownVoiceInternal()
+12-31 04:34:39.288  3326  3390 I RcsClientLib: shouldUseCarrierServicesJibeService: true, CarrierServices rcs service found: true
+12-31 04:34:39.298  3326  3389 I RcsClientLib: com.google.android.rcs.client.signup.SignupService connected
+12-31 04:34:39.295  3442  3598 I CarrierServices: [40] fjp.y: Bugle is default SMS app: true
+12-31 04:34:39.300  3442  5672 I CarrierServices: [68] fhf.b: Config state is not ACCEPTED, provisioning still in progress
+12-31 04:34:39.300  3442  5672 I CarrierServices: [68] fhf.b: RcsAvailabilityManager: Rcs Availability still DISABLED_VIA_GSERVICES (RCS is disabled for this carrier by Google)
+12-31 04:34:39.300  3442  5672 I CarrierServices: [68] fdh.s: ProvisioningEngineManager: onCsLibPhenotypeUpdated, provisioningTaskInBugleEnabled = false, currentProvisioningStrategy = fgw
+12-31 04:34:39.302  3273  3273 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10137; state: ENABLED
+12-31 04:34:39.303  3866  3866 I ProvidersCache: Updating roots due to change on user 0at content://com.android.providers.media.documents/root
+12-31 04:34:39.309  3442  3889 I CarrierServices: [62] fjp.f: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
+12-31 04:34:39.309  3326  3446 W BugleRcsEngine: [70] RcsProfileService.g: Result is null when getting value for id:4
+12-31 04:34:39.309  3326  3446 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -2
+12-31 04:34:39.312  3326  3446 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -2
+12-31 04:34:39.312  3326  3446 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -2
+12-31 04:34:39.313  3326  3446 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -2
+12-31 04:34:39.313  3326  3446 W Bugle   : SubscriptionUtilsAsOfLMR1: getSelfRawNumber: subInfo is null for subscription{id:-1}
+12-31 04:34:39.319  1489  1880 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 04:34:39.323  3326  3370 W BugleAction: No default number, returning empty msisdn
+12-31 04:34:39.323  1330  5572 I MS_Utils: version of com.google.android.apps.maps = 1067529190
+12-31 04:34:39.324  3326  3389 W BugleTachygram: Not using Tachygram because PEv3 is disabled
+12-31 04:34:39.326  3326  3446 W BugleAction: No default number, returning empty msisdn
+12-31 04:34:39.326  3326  5679 W BugleTachygram: Not using Tachygram because PEv3 is disabled
+12-31 04:34:39.327  3326  5679 I BugleTransport: isChatAvailable: true, enabledTransport: 1
+12-31 04:34:39.328  3326  3445 W BugleAction: No default number, returning empty msisdn
+12-31 04:34:39.328  3326  3446 W BugleTachygram: Not using Tachygram because PEv3 is disabled
+12-31 04:34:39.328  3326  3446 I BugleTransport: isChatAvailable: true, enabledTransport: 1
+12-31 04:34:39.330  3442  3889 I CarrierServices: [62] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-31 04:34:39.336  3442  5672 I CarrierServices: [68] fxv.d: Received Provisioning Event: [Bugle information (100)]
+12-31 04:34:39.336  3442  5672 I CarrierServices: [68] fxv.d: JibeService is running, passing event to provisioning engine.
+12-31 04:34:39.336  3442  5672 I CarrierServices: [68] fgw.f: Handling Provisioning Event: [Bugle information (100)]
+12-31 04:34:39.337  3442  5672 I CarrierServices: [68] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-31 04:34:39.341  1705  2841 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 04:34:39.345  3326  3389 I BugleTransport: isChatAvailable: true, enabledTransport: 1
+12-31 04:34:39.354  1541  1541 I PhenotypeModule: PhenotypeModule.receiveBroadcast():373 onReceive() urgent = false
+12-31 04:34:39.354  1541  1541 I PhenotypeModule: PhenotypeModule.maybeFetchAndUpdate():166 maybeFetchAndUpdate: start new task to fetch
+12-31 04:34:39.358  1541  1541 I PhenotypeModule: PhenotypeModule.receiveBroadcast():373 onReceive() urgent = false
+12-31 04:34:39.359  3442  3598 I CarrierServices: [40] fhf.b: Bugle has minimum required RCS permissions: true
+12-31 04:34:39.366  1541  1541 I PhenotypeModule: PhenotypeModule.receiveBroadcast():373 onReceive() urgent = false
+12-31 04:34:39.426  1541  1897 I SP      : <==== Finishing job {m:b:u:l, fg}, 2093 ms. elapsed since start
+12-31 04:34:39.426  1541  1897 I SuperpacksForegroundTaskService: SuperpacksForegroundTaskService.finishJob():54 SuperpacksForegroundTaskService.finishJob()
+12-31 04:34:39.427  3866  5683 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-31 04:34:39.428  3442  3598 I CarrierServices: [40] fjp.x: Rcs is enabled from user settings: true
+12-31 04:34:39.428  3442  3889 I CarrierServices: [62] fjp.y: Bugle is default SMS app: true
+12-31 04:34:39.428  3442  5672 I CarrierServices: [68] fjp.y: Bugle is default SMS app: true
+12-31 04:34:39.428  3442  5672 I CarrierServices: [68] fhf.b: Bugle has minimum required RCS permissions: true
+12-31 04:34:39.428  3442  3889 I CarrierServices: [62] fhf.b: Bugle has minimum required RCS permissions: true
+12-31 04:34:39.429  3442  5672 I CarrierServices: [68] fjp.x: Rcs is enabled from user settings: true
+12-31 04:34:39.434  3442  3889 I CarrierServices: [62] fjp.x: Rcs is enabled from user settings: true
+12-31 04:34:39.446   482   569 I system_server: Background young concurrent copying GC freed 554610(20MB) AllocSpace objects, 19(508KB) LOS objects, 45% free, 24MB/44MB, paused 27.465ms,39us total 490.571ms
+12-31 04:34:39.450  1110  1408 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:39.455  3442  3889 I CarrierServices: [62] fhf.b: Config state is not ACCEPTED, provisioning still in progress
+12-31 04:34:39.455  3442  3889 I CarrierServices: [62] fhf.b: RcsAvailabilityManager: Rcs Availability still DISABLED_VIA_GSERVICES (RCS is disabled for this carrier by Google)
+12-31 04:34:39.455  3326  3390 I BugleRcs: RcsAvailabilityUpdaterRemote: updateRcsAvailabilityPostProcess, Get Updated RcsAvailability, RcsAvailability: DISABLED_VIA_GSERVICES, SimId: redacted-pii[20-chars]
+12-31 04:34:39.455  3326  3390 I RcsClientLib: Disconnecting SignupService
+12-31 04:34:39.457  3326  3389 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to RCS is disabled for this carrier by Google, lastAvailability is null, simId hash = -3802393675995780187, isPev3Enabled = false
+12-31 04:34:39.458  3442  5672 I CarrierServices: [68] fhf.b: Config state is not ACCEPTED, provisioning still in progress
+12-31 04:34:39.458  3442  5672 I CarrierServices: [68] fhf.b: RcsAvailabilityManager: Rcs Availability still DISABLED_VIA_GSERVICES (RCS is disabled for this carrier by Google)
+12-31 04:34:39.458  1541  1899 I PhenotypeModule: PhenotypeModule.handlePhenotypeConfigurationUpdatesInternal():350 Latency of updating configurations from phenotype (experiment v4): 23
+12-31 04:34:39.458  1541  1899 I PhenotypeModule: PhenotypeModule.handlePhenotypeConfigurationUpdates():277 Latency of updating configurations from phenotype (ExperimentV4): 23
+12-31 04:34:39.461  1541  1899 I PhenotypeModule: PhenotypeModule.lambda$fetchAndUpdate$2():220 fetchAndUpdate() : Success, hasFlags=true, fetchStatus=2026-12-31 04:34:39{reason=2, isFullFetch=false, success=true, isEmpty=false, isDelta=false, fetchedFlagsCount=922, deletedFlagsCount=0, updatedFlagsCount=0, totalTime=105}
+12-31 04:34:39.463  3442  3598 I CarrierServices: [40] fhf.b: Config state is not ACCEPTED, provisioning still in progress
+12-31 04:34:39.463  3442  3598 I CarrierServices: [40] fhf.b: RcsAvailabilityManager: Rcs Availability still DISABLED_VIA_GSERVICES (RCS is disabled for this carrier by Google)
+12-31 04:34:39.466  3326  3369 I BugleRcs: RcsAvailabilityUpdaterRemote: postUpdateRcsAvailability : success updating RCS availability async
+12-31 04:34:39.471  1330  1400 I Icing   : doRemovePackageData com.android.nfc
+12-31 04:34:39.471  1330  1400 I Icing   : doRemovePackageData com.android.nfc
+12-31 04:34:39.473  1330  1400 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-31 04:34:39.483  1541  1897 I SP      : Download stopped: delight:main_en_840_2022102600_1, succeeded foreground, size: 20290852
+12-31 04:34:39.485  1110  1408 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:39.487  1541  1897 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 7 candidates
+12-31 04:34:39.522  1110  1408 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:39.542  3442  3442 I PhenotypeBackgroundRecv: Skipping com.google.android.ims#com.google.android.ims which doesn't use ProcessStable flags.
+12-31 04:34:39.547  1630  1673 I FuseDaemon: Background young concurrent copying GC freed 17729(1406KB) AllocSpace objects, 0(0B) LOS objects, 30% free, 3418KB/4887KB, paused 70.956ms,6us total 168.686ms
+12-31 04:34:39.548  1541  2818 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.inputmethod.latin
+12-31 04:34:39.550  1110  3366 I PackageUpdateTaskChimer: Scheduling Phenotype config package catchup updates to be 86400 seconds from now (1798691679550) [CONTEXT service_id=51 ]
+12-31 04:34:39.552  1330  1400 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-31 04:34:39.558  1541  1897 I SP      : Scheduling job with delay of 0s for {m:b:u:l, fg}, 1 candidates
+12-31 04:34:39.564  1541  1541 I SpBackgroundTask: SuperpacksBackgroundJobService.onStartJob():23 onStartJob: android.app.job.JobParameters@5b2da4c
+12-31 04:34:39.564  1541  1541 I SP      : ====> Starting job {m:b:u:l, bg}
+12-31 04:34:39.580  1541  1897 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 2 candidates
+12-31 04:34:39.585  1541  1897 I SP      : Scheduling: download stopped, 0 started, 0 paused, 10 scheduled, 10 pending: manifests:kc_tflite_model-20220919 * {W:b:u:l, bg}, manifests:content_cache-2022112214 * {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 * {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f * {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en * {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 * {m:b:u:l, bg}, transformer_concept:2023011913_en * {m:b:u:l, bg}, transformer_expression:2023012316_en * {m:b:u:l, bg}, ranking_model:gesture-ranking-20211120_163517 * {m:b:u:l, fg}, next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb * {m:b:u:l, bg}
+12-31 04:34:39.587  1541  1541 I SuperpacksForegroundTaskService: SuperpacksForegroundTaskService.onStartCommand():41 SuperpacksForegroundTaskService.onStartCommand(): 1
+12-31 04:34:39.608  1541  1541 I SP      : ====> Starting job {m:b:u:l, fg}
+12-31 04:34:39.608  1541  1541 I SpBackgroundTask: SuperpacksBackgroundJobService.onStartJob():23 onStartJob: android.app.job.JobParameters@479fb11
+12-31 04:34:39.608  1541  1541 I SP      : ====> Starting job {W:b:u:l, bg}
+12-31 04:34:39.608  1110  3366 I HeterodyneSyncScheduler: Scheduling a periodic sync task every 14400 seconds, with flex of 1800 seconds [CONTEXT service_id=51 ]
+12-31 04:34:39.609  1110  5605 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:39.613  1110  3258 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:39.620  1330  1400 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-31 04:34:39.621  1110  5605 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:39.627  1110  3258 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:39.627  1110  3258 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.627  1110  3258 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:39.627  1110  3258 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:39.627  1110  3258 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:39.627  1110  3258 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.627  1110  3258 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:39.631  1110  5605 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:39.646  1110  3366 I HeterodyneSyncScheduler: Scheduling adaptive one off task with window [14400, 604800] in seconds [CONTEXT service_id=51 ]
+12-31 04:34:39.666  1541  1897 I SP      : Scheduling job with delay of 0s for {m:b:u:l, fg}, 1 candidates
+12-31 04:34:39.675  1110  3258 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:39.675  1110  3258 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:39.675  1110  3258 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.675  1110  3258 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:39.676  1110  3258 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:39.676  1110  3258 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:39.676  1110  3258 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.676  1110  3258 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:39.705  1330  1400 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-31 04:34:39.719  1541  1897 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 2 candidates
+12-31 04:34:39.719  1541  1541 I SuperpacksForegroundTaskService: SuperpacksForegroundTaskService.onStartCommand():41 SuperpacksForegroundTaskService.onStartCommand(): 2
+12-31 04:34:39.762  1330  1400 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-31 04:34:39.768  1110  1110 D CompatibilityChangeReporter: Compat change id reported: 119147584; UID 10120; state: ENABLED
+12-31 04:34:39.772  1110  5297 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:39.773  1630  1684 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10161; state: ENABLED
+12-31 04:34:39.801  1630  1903 I TranscodeHelper: Empty transcode compat stale
+12-31 04:34:39.802   283   356 I netd    : tetherGetStats() -> {[]} <1.08ms>
+12-31 04:34:39.803  1630  1903 I TranscodeHelper: Parsed 0 packages from resource
+12-31 04:34:39.803  1630  1903 I TranscodeHelper: Parsed 8 packages from device config
+12-31 04:34:39.803  1630  1903 I MediaProvider: Changed PhotoPickerGetContentActivity component state to STATE_DISABLED ( 2 )
+12-31 04:34:39.804  1630  1903 I MediaProvider: Changed PhotoPickerUserSelectActivity component state to STATE_DISABLED ( 2 )
+12-31 04:34:39.804  1630  1903 I MediaApplication: Changed PhotoPickerSettingsActivity component state to STATE_DISABLED ( 2 )
+12-31 04:34:39.806  1110  5593 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:39.806  1541  1897 I SP      : Scheduling: job start ({m:b:u:l, bg}), 7 started, 0 paused, 3 scheduled, 10 pending: manifests:kc_tflite_model-20220919 * {W:b:u:l, bg}, manifests:content_cache-2022112214 * {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 @ * {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ * {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en @ * {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 @ * {m:b:u:l, bg}, transformer_concept:2023011913_en @ * {m:b:u:l, bg}, transformer_expression:2023012316_en @ * {m:b:u:l, bg}, ranking_model:gesture-ranking-20211120_163517 * {m:b:u:l, fg}, next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb @ * {m:b:u:l, bg}
+12-31 04:34:39.806  1110  5593 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:39.807  1110  5593 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.807  1110  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:39.807  1110  5593 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:39.808  1110  5593 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:39.808  1110  5593 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.808  1110  5593 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:39.810   283   356 I netd    : bandwidthSetGlobalAlert(2097152) <0.10ms>
+12-31 04:34:39.813  1541  1897 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 2 candidates
+12-31 04:34:39.817  1110  3258 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:39.818  1110  3258 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:39.818  1110  3258 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.818  1110  3258 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:39.819  1110  3258 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:39.819  1110  3258 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:39.819  1110  3258 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.820  1110  3258 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:39.822  1110  5297 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:39.823  1541  1897 I SP      : Scheduling: job start ({m:b:u:l, fg}), 1 started, 0 paused, 2 scheduled, 10 pending: manifests:kc_tflite_model-20220919 * {W:b:u:l, bg}, manifests:content_cache-2022112214 * {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 @ {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en @ {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 @ {m:b:u:l, bg}, transformer_concept:2023011913_en @ {m:b:u:l, bg}, transformer_expression:2023012316_en @ {m:b:u:l, bg}, ranking_model:gesture-ranking-20211120_163517 @ * {m:b:u:l, fg}, next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb @ {m:b:u:l, bg}
+12-31 04:34:39.826  1541  1897 I SP      : Scheduling: job start ({W:b:u:l, bg}), 2 started, 0 paused, 0 scheduled, 10 pending: manifests:kc_tflite_model-20220919 @ * {W:b:u:l, bg}, manifests:content_cache-2022112214 @ * {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 @ {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en @ {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 @ {m:b:u:l, bg}, transformer_concept:2023011913_en @ {m:b:u:l, bg}, transformer_expression:2023012316_en @ {m:b:u:l, bg}, ranking_model:gesture-ranking-20211120_163517 @ {m:b:u:l, fg}, next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb @ {m:b:u:l, bg}
+12-31 04:34:39.826  1541  1897 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/animation.zip to b1f6f47a53f7820be91b9fe247728980.zip.fetched (constraints: m:b:u:l)
+12-31 04:34:39.826  1541  1897 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/fonts.zip to 305f81355a729e382ea9f374dd286d9f.zip.fetched (constraints: m:b:u:l)
+12-31 04:34:39.827  1541  1897 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/expressive_concepts_triggering/2022011819/en.zip to 2022011819_en.zip.fetched (constraints: m:b:u:l)
+12-31 04:34:39.827  1541  1897 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/emoji/20230201113008/en_us.zip to 60932fe37d5f6d7a3e60488d8a1755c4.zip.fetched (constraints: m:b:u:l)
+12-31 04:34:39.828  1541  1897 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/transformer_concept/2023011913/en.zip to 2023011913_en.zip.fetched (constraints: m:b:u:l)
+12-31 04:34:39.829  1541  1897 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/transformer_expression/2023012316/en.zip to 2023012316_en.zip.fetched (constraints: m:b:u:l)
+12-31 04:34:39.832  1330  1400 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-31 04:34:39.836  1541  1897 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/next_word_predictor/prod/tflite-nwp-20230309_154225.zip to tflite-nwp-be541314788c7304827a9710c3ac4edb.zip.fetched (constraints: m:b:u:l)
+12-31 04:34:39.838  1110  5297 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:39.840  1330  1400 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-31 04:34:39.860  1110  3258 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:39.860  1110  3258 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:39.860  1110  3258 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.860  1110  3258 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:39.860  1110  3258 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:39.860  1110  3258 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:39.860  1110  3258 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.860  1110  3258 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:39.867  1541  1897 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/gesture_ranking_model/gesture-ranking-20211120_163517.zip to gesture-ranking-20211120_163517.zip.fetched (constraints: m:b:u:l)
+12-31 04:34:39.868  1541  1897 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/kc_triggering_model/superpacks-manifest-20220805_235142.json to kc_tflite_model-20220919.fetched (constraints: W:b:u:l)
+12-31 04:34:39.868  1541  1897 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/superpacks_manifest.json to content_cache-2022112214.fetched (constraints: W:b:u:l)
+12-31 04:34:39.871  1110  3258 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:39.872  1110  3258 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:39.872  1110  3258 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.872  1110  3258 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:39.872  1110  3258 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:39.872  1110  3258 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:39.872  1110  3258 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.872  1110  3258 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:39.879  1110  5527 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:39.879  1110  5527 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:39.879  1110  5527 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.879  1110  5527 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:39.880  1110  5527 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:39.880  1110  5527 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:39.881  1110  5527 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.881  1110  5527 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:39.886  1110  4586 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.phenotype.service.sync.PhenotypeConfigurator finished executing. cause:7 result: 1 elapsed_millis: 40196 uptime_millis: 40196 exec_start_elapsed_seconds: 56 [CONTEXT service_id=218 ]
+12-31 04:34:39.888  1541  1689 I SuperDelight: SuperDelightUnpacker$UnpackCancellableTask.execute():102 UnpackCancellableTask#execute(): fst-decompress /data/user/0/com.google.android.inputmethod.latin/files/superpacks/delight/main_en_840_2022102600_1.staged
+12-31 04:34:39.896   283  5697 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10130 0}
+12-31 04:34:39.901   283  5699 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-31 04:34:39.901   283  5699 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x76df3a448610
+12-31 04:34:39.902   283  5699 I resolv  : doQuery: rcode=0, ancount=8, return value=161
+12-31 04:34:39.902  1110  5527 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:39.902  1110  5527 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:39.903   283  5698 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-31 04:34:39.903   283  5698 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x76df4a446090
+12-31 04:34:39.903   283  5698 I resolv  : doQuery: rcode=0, ancount=8, return value=257
+12-31 04:34:39.904  1110  5527 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.904  1541  5696 D TrafficStats: tagSocket(153) with statsTag=0xffffffff, statsUid=-1
+12-31 04:34:39.904  1110  5527 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:39.905  1110  5527 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:39.905  1110  5527 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:39.905  1110  5527 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.906  1110  5527 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:39.918  1541  5696 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-31 04:34:39.918  1541  5696 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-31 04:34:39.918  1541  5696 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setUseSessionTickets(Z)V (max-target-q, reflection, denied)
+12-31 04:34:39.918  1541  5696 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-31 04:34:39.918  1541  5696 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-31 04:34:39.918  1541  5696 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setHostname(Ljava/lang/String;)V (max-target-q, reflection, denied)
+12-31 04:34:39.918  1541  5696 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
+12-31 04:34:39.918  1541  5696 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setAlpnProtocols([B)V (max-target-q, reflection, denied)
+12-31 04:34:39.934  1330  1400 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-31 04:34:39.953  1110  5527 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:39.954  1541  1550 I putmethod.latin: Background young concurrent copying GC freed 70474(2890KB) AllocSpace objects, 5(224KB) LOS objects, 46% free, 11MB/21MB, paused 128us,20us total 126.856ms
+12-31 04:34:39.954  1110  5527 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:39.954  1110  5527 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.955  1110  5527 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:39.955  1110  5527 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:39.956  1110  5527 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:39.956  1110  5527 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.956  1110  5527 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:39.960  1110  2129 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:39.972  1110  5598 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.phenotype.service.sync.PhenotypeConfigurator started execution. cause:5 exec_start_elapsed_seconds: 96 [CONTEXT service_id=218 ]
+12-31 04:34:39.995  1110  5589 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:39.995  1110  5589 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:39.995  1110  5589 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.996  1110  5589 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:39.996  1110  5589 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:39.996  1110  5589 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:39.997  1110  5589 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:39.997  1110  5589 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:40.006  1110  2129 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:40.042  1110  5589 I bwir    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-31 04:34:40.057  1110  4945 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:40.059  1110  4945 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:40.060  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:40.060  1110  4945 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:40.060  1110  4945 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:40.061  1110  4945 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:40.061  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:40.061  1110  4945 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:40.062   482   888 D BufferPoolAccessor2.0: evictor expired: 4, evicted: 0
+12-31 04:34:40.062   822  1204 D BufferPoolAccessor2.0: evictor expired: 3, evicted: 0
+12-31 04:34:40.070  1110  4945 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:40.070  1110  4945 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:40.071  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:40.073  1110  4945 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:40.074  1110  4945 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:40.075  1110  4945 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:40.075  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:40.076  1110  4945 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:40.082  1110  4945 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:40.084  1110  4945 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:40.085  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:40.085  1110  4945 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:40.086  1110  2129 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:40.088  1110  4945 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:40.090  1110  4945 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:40.096  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:40.097  1110  4945 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:40.103   427  5550 D BufferPoolAccessor2.0: bufferpool2 0x71d244dc49d8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 2/4 (fetch/transfer)
+12-31 04:34:40.104   427  5550 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-31 04:34:40.118   434   862 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-31 04:34:40.129  1110  4945 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:40.129  1110  4945 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:40.129  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:40.129  1110  4945 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:40.129  1110  4945 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:40.130  1110  4945 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:40.130  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:40.130  1110  4945 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:40.156   324   324 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-31 04:34:40.178  1078  1078 D TaplTarget: Launcher.onNewIntent: Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10400100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity (has extras) }
+12-31 04:34:40.236  1110  1120 I .gms.persistent: Background young concurrent copying GC freed 314611(12MB) AllocSpace objects, 32(1528KB) LOS objects, 32% free, 27MB/40MB, paused 20us,24us total 190.667ms
+12-31 04:34:40.275  1330  1400 I Icing   : Indexing done com.google.android.gms-apps
+12-31 04:34:40.318  1142  1193 D EGL_emulation: app_time_stats: avg=120.38ms min=9.98ms max=1046.90ms count=11
+12-31 04:34:40.335   482  1638 W AppSearchIcing: icing-search-engine.cc:217: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-31 04:34:40.349  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838217
+12-31 04:34:40.377  1110  4945 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:40.377  1110  4945 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:40.377  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:40.377  1110  4945 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:40.377  1110  4945 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:40.377  1110  4945 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:40.377  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:40.377  1110  4945 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:40.403  1613  1998 I AiAiEcho: Predicting[0]:
+12-31 04:34:40.449  1613  1998 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-31 04:34:40.454  1110  4945 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:40.455  1110  4945 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:40.467  1078  2076 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=Q0{delegate=L0{logId=37, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=y1.J@65777f7
+12-31 04:34:40.523  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:40.554  1330  1400 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-31 04:34:40.557  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838050
+12-31 04:34:40.557  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838044
+12-31 04:34:40.561  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838051
+12-31 04:34:40.561  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837961
+12-31 04:34:40.564  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837973
+12-31 04:34:40.565  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838041
+12-31 04:34:40.565  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838412
+12-31 04:34:40.565  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837964
+12-31 04:34:40.565  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838540
+12-31 04:34:40.597  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838539
+12-31 04:34:40.597  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838553
+12-31 04:34:40.597  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838190
+12-31 04:34:40.597  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838026
+12-31 04:34:40.597  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838419
+12-31 04:34:40.597  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837999
+12-31 04:34:40.598  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838146
+12-31 04:34:40.598  5246  5301 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837998
+12-31 04:34:40.660  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-31 04:34:40.683  1110  4945 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:40.688  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-31 04:34:40.689  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=-1 fieldName=null extras=null}, false)
+12-31 04:34:40.689  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-31 04:34:40.689  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-31 04:34:40.739  1110  4945 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:40.782  1110  4945 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:40.793  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:40.806  1110  4945 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:40.815  1142  1142 D DashboardFragment: unregister observer: @cb36db3, uri: content://com.google.android.apps.wellbeing.api/digitalWellbeingSummary
+12-31 04:34:40.865  1705  1705 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-31 04:34:40.887  1541  1541 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in csi
+12-31 04:34:40.887  1541  1541 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in csi
+12-31 04:34:40.888  1541  1691 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214033 -> 0_resource_name_obfuscated : WaitTime = 0 ms : RunTime = 1 ms
+12-31 04:34:40.889  1541  5696 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (max-target-q,core-platform-api, reflection, denied)
+12-31 04:34:40.889  1541  5696 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->getAlpnSelectedProtocol()[B (max-target-q, reflection, denied)
+12-31 04:34:40.891  5364  5373 W System  : A resource failed to call AbstractCursor.close.
+12-31 04:34:40.891  1541  1541 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in ebn
+12-31 04:34:40.891  1541  1541 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in ebn
+12-31 04:34:40.891  1541  1691 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214024 -> 0_resource_name_obfuscated : WaitTime = 0 ms : RunTime = 1 ms
+12-31 04:34:40.891  1541  1541 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in eco
+12-31 04:34:40.891  1541  1541 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in eco
+12-31 04:34:40.892  1541  1691 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214027 -> 0_resource_name_obfuscated : WaitTime = 0 ms : RunTime = 0 ms
+12-31 04:34:40.893  1541  1541 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in een
+12-31 04:34:40.893  1541  1541 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in een
+12-31 04:34:40.893  1541  1691 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214034 -> 0_resource_name_obfuscated : WaitTime = 0 ms : RunTime = 0 ms
+12-31 04:34:40.893  1541  1541 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-31 04:34:40.897  1541  1541 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+12-31 04:34:40.897  1541  1541 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-31 04:34:40.897  1541  1541 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-31 04:34:40.902   822   822 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:2
+12-31 04:34:40.906  1541  1541 I StyledKeyboardTheme: StyledKeyboardTheme.<init>():87 Pref: [], themeName: [silk:], darkMode: [false], cacheKey: [overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c]
+12-31 04:34:40.912   822   822 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:2
+12-31 04:34:40.912   822   822 D vol.VolumeDialogImpl: dismissH: skipping dismiss because isAnimatingDismiss is true and showingStateInconsistent is false
+12-31 04:34:40.914  1541  1541 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-31 04:34:40.914  1541  1541 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-31 04:34:40.914  1541  1541 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-31 04:34:40.914  1541  1541 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-31 04:34:40.914  1541  1541 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-31 04:34:40.914  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_bottom4dp_stylesheet_noshadow_gsans_pillkey_silkpopup_refinedkp_materiallight_phone_400_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c_port
+12-31 04:34:40.920  1142  1568 D SlicesDatabaseHelper: Created databases
+12-31 04:34:40.941   482   899 D ConnectivityService: requestNetwork for uid/pid:10132/1696 activeRequest: null callbackRequest: 133 [NetworkRequest [ REQUEST id=134, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-31 04:34:40.956  1613  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-31 04:34:40.957  1613  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-31 04:34:40.970  1142  1568 D SlicesDatabaseHelper: Created databases
+12-31 04:34:40.972   482   765 D ConnectivityService: NetReassign [134 : null → 101] [c 3] [a 12] [i 12]
+12-31 04:34:40.974   482   758 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=134, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-31 04:34:40.978  1541  1541 I GoogleInputMethodService: GoogleInputMethodService.onCreateInputView():1768 onCreateInputView()
+12-31 04:34:40.980  1110  4945 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:40.981  1110  4945 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:40.981  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:40.981  1110  4945 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:40.981  1110  4945 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:40.981   482   758 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=134, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-31 04:34:40.981   482   758 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=134, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-31 04:34:41.001   482   758 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=134, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-31 04:34:41.003  1110  4945 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:41.004  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:41.005  1110  4945 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:41.029  1142  1568 D RefreshRatePrefCtr: DEFAULT_REFRESH_RATE : 60.0 mPeakRefreshRate : 60.0
+12-31 04:34:41.036   287   287 D Zygote  : Forked child process 5715
+12-31 04:34:41.059  5715  5715 I equicksearchbox: Using CollectorTypeCC GC.
+12-31 04:34:41.062   482   888 D BufferPoolAccessor2.0: evictor expired: 2, evicted: 0
+12-31 04:34:41.067  5715  5715 W equicksearchbox: Unexpected CPU variant for x86: x86_64.
+12-31 04:34:41.067  5715  5715 W equicksearchbox: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-31 04:34:41.070  1110  5297 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:41.105  1705  2278 I A       : Creating in-process transport to InProcessServerAddress[com.google.android.googlequicksearchbox/OnDeviceServer[Hash:25940093]]
+12-31 04:34:41.116   375   396 I adbd    : jdwp connection from 5715
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: No service published for: ethernet
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:166)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$136.createService(SystemServiceRegistry.java:1809)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:1908)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1585)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2120)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:900)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at android.content.Context.getSystemService(Context.java:4168)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at com.android.settings.network.EthernetTetherPreferenceController.<init>(EthernetTetherPreferenceController.java:46)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:143)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:362)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:332)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:165)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:122)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at android.content.ContentProvider.call(ContentProvider.java:2511)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:525)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:295)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-31 04:34:41.120  1142  1568 E SystemServiceRegistry: 	at android.os.Binder.execTransact(Binder.java:1244)
+12-31 04:34:41.130  1110  5297 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:41.130  1110  5297 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:41.141  5715  5715 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10119; state: ENABLED
+12-31 04:34:41.161  1705  2278 I A       : group apa_head_suggest not present without account in *
+12-31 04:34:41.164  1705  2278 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.014S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT1M10.299S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT0.003S (ZERO_TO_TWO_SECONDS))
+12-31 04:34:41.166  1705  2278 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
+12-31 04:34:41.173   822   877 D EGL_emulation: app_time_stats: avg=1815.04ms min=22.51ms max=5044.24ms count=3
+12-31 04:34:41.182   822   877 D EGL_emulation: app_time_stats: avg=4820.16ms min=391.69ms max=9248.63ms count=2
+12-31 04:34:41.195  5715  5715 D nativeloader: Configuring classloader-namespace for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=31, uses_libraries=ALL, library_path=/product/priv-app/Velvet/lib/x86_64:/product/priv-app/Velvet/Velvet.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.googlequicksearchbox
+12-31 04:34:41.218  1110  1422 W .gms.persistent: Long monitor contention with owner highpool[1] (1408) at boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long)(MessageQueue.java:600) waiters=0 in android.os.Message android.os.MessageQueue.next() for 209ms
+12-31 04:34:41.219  5715  5715 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=31, uses_libraries=ALL, library_path=/product/priv-app/Velvet/lib/x86_64:/product/priv-app/Velvet/Velvet.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.googlequicksearchbox
+12-31 04:34:41.220  1110  4945 W .gms.persistent: Long monitor contention with owner highpool[1] (1408) at boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long)(MessageQueue.java:600) waiters=1 in boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long) for 215ms
+12-31 04:34:41.222  5715  5715 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=31, uses_libraries=ALL, library_path=/product/priv-app/Velvet/lib/x86_64:/product/priv-app/Velvet/Velvet.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.googlequicksearchbox
+12-31 04:34:41.230  5715  5715 D nativeloader: Configuring vendor-classloader-namespace for unbundled product apk /product/priv-app/Velvet/Velvet.apk. target_sdk_version=31, uses_libraries=, library_path=/product/priv-app/Velvet/lib/x86_64:/product/priv-app/Velvet/Velvet.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.googlequicksearchbox:/product/lib64:/system/product/lib64
+12-31 04:34:41.231  1541  1541 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-31 04:34:41.241  1330  1400 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-31 04:34:41.250  5715  5715 V GraphicsEnvironment: ANGLE Developer option for 'com.google.android.googlequicksearchbox' set to: 'default'
+12-31 04:34:41.250  5715  5715 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.googlequicksearchbox: false
+12-31 04:34:41.250  5715  5715 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-31 04:34:41.260  1110  4945 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:41.260  1541  1541 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+12-31 04:34:41.261  1110  4945 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:41.263  5715  5715 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-31 04:34:41.265  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:41.268  5715  5715 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-31 04:34:41.279  1110  4945 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:41.282  1110  4945 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:41.282  1110  4945 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:41.284  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:41.292  1110  4945 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:41.299  1705  2510 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-31 04:34:41.300  1705  2510 I A       : Using proto config with mendel
+12-31 04:34:41.303  5715  5715 I MultiDex: VM with version 2.1.0 has multidex support
+12-31 04:34:41.303  5715  5715 I MultiDex: Installing application
+12-31 04:34:41.303  5715  5715 I MultiDex: VM has multidex support, MultiDex support library is disabled.
+12-31 04:34:41.311  1541  1541 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-31 04:34:41.311  1541  1541 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+12-31 04:34:41.311  1541  1541 I AndroidIME: KeyboardViewManager.updateKeyboardBackgroundFrameVisibility():357 Set background frame visibility. old:8, new:8
+12-31 04:34:41.311  1541  1541 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-31 04:34:41.311  1541  1541 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-31 04:34:41.312  1541  1541 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-31 04:34:41.320  5715  5715 I DefaultInitializer: Initialized process com.google.android.googlequicksearchbox
+12-31 04:34:41.329  1705  2510 I A       : Using proto config with mendel
+12-31 04:34:41.345  1110  1408 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:41.366  1541  1541 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in csi.
+12-31 04:34:41.366  1541  1541 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in ebn.
+12-31 04:34:41.366  1541  1541 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in eco.
+12-31 04:34:41.366  1541  1541 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in een.
+12-31 04:34:41.398  1142  1568 D CustomizableLockScreenUtils: is_custom_lock_screen_quick_affordances_feature_enabled=0
+12-31 04:34:41.400  1110  4945 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:41.400  1110  4945 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:41.400  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:41.400  1110  4945 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:41.400  1110  4945 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:41.400  1110  4945 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:41.400  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:41.400  1110  4945 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:41.401   283  5736 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10132 0}
+12-31 04:34:41.412  1541  1897 I SP      : Download stopped: dynamic_art:b1f6f47a53f7820be91b9fe247728980, succeeded, size: 557904
+12-31 04:34:41.418   283  5738 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-31 04:34:41.418   283  5738 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x76df3a44ab30
+12-31 04:34:41.418   283  5738 I resolv  : doQuery: rcode=0, ancount=8, return value=169
+12-31 04:34:41.422  1541  1550 I putmethod.latin: NativeAlloc concurrent copying GC freed 57487(2548KB) AllocSpace objects, 1(136KB) LOS objects, 49% free, 10MB/21MB, paused 10.142ms,20us total 282.096ms
+12-31 04:34:41.424   283  5737 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-31 04:34:41.424   283  5737 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x76df4a4449d0
+12-31 04:34:41.424   283  5737 I resolv  : doQuery: rcode=0, ancount=8, return value=265
+12-31 04:34:41.425  1541  1897 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 9 pending: manifests:kc_tflite_model-20220919 @ {W:b:u:l, bg}, manifests:content_cache-2022112214 @ {W:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en @ {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 @ {m:b:u:l, bg}, transformer_concept:2023011913_en @ {m:b:u:l, bg}, transformer_expression:2023012316_en @ {m:b:u:l, bg}, ranking_model:gesture-ranking-20211120_163517 @ {m:b:u:l, fg}, next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb @ {m:b:u:l, bg}
+12-31 04:34:41.462  1142  1568 D CustomizableLockScreenUtils: is_custom_lock_screen_quick_affordances_feature_enabled=0
+12-31 04:34:41.472  5715  5740 W equicksearchbox: Accessing hidden field Ljava/util/Collections$SynchronizedCollection;->mutex:Ljava/lang/Object; (max-target-o, reflection, denied)
+12-31 04:34:41.473  1541  1897 I SP      : Download stopped: dynamic_art:305f81355a729e382ea9f374dd286d9f, succeeded, size: 30514
+12-31 04:34:41.475  5715  5740 W equicksearchbox: Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+12-31 04:34:41.475  1110  1408 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:41.476  5715  5740 W equicksearchbox: Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+12-31 04:34:41.492  1110  1408 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:41.510  1142  1568 D CustomizableLockScreenUtils: is_custom_lock_screen_quick_affordances_feature_enabled=0
+12-31 04:34:41.538  1110  4945 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:41.538  1110  4945 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:41.538  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:41.538  1110  4945 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:41.538  1110  4945 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:41.539  1110  4945 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:41.539  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:41.539  1110  4945 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: Get slice data from XML failed
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:362)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:332)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:165)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:122)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2511)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:525)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:295)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1244)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at java.lang.Class.classForName(Native Method)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at java.lang.Class.forName(Class.java:454)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at java.lang.Class.forName(Class.java:379)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:139)
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	... 19 more
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-31 04:34:41.540  1142  1568 W SliceDataConverter: 	... 23 more
+12-31 04:34:41.541  1541  1897 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 8 pending: manifests:kc_tflite_model-20220919 @ {W:b:u:l, bg}, manifests:content_cache-2022112214 @ {W:b:u:l, bg}, expressive_concepts_triggering:2022011819_en @ {m:b:u:l, bg}, emoji:60932fe37d5f6d7a3e60488d8a1755c4 @ {m:b:u:l, bg}, transformer_concept:2023011913_en @ {m:b:u:l, bg}, transformer_expression:2023012316_en @ {m:b:u:l, bg}, ranking_model:gesture-ranking-20211120_163517 @ {m:b:u:l, fg}, next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb @ {m:b:u:l, bg}
+12-31 04:34:41.573  1110  5605 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:41.596  5715  5715 I A       : Initializing GMS Compliance Client Library...
+12-31 04:34:41.596  5715  5715 I A       : Checking for device compliance...
+12-31 04:34:41.596  5715  5715 I A       : Feature is disabled!
+12-31 04:34:41.599  5715  5715 I A       : Completed library init.
+12-31 04:34:41.618  1142  1568 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-31 04:34:41.626  1142  1568 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-31 04:34:41.626  1142  1568 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-31 04:34:41.628  1142  1568 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionDetailPreferenceController
+12-31 04:34:41.640  5715  5715 I PhenotypeBackgroundRecv: Skipping assistant_auto_tng_libraries_device#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-31 04:34:41.646  1142  1568 D ch_callQuality: isDeviceSupport: falsemIsChecked: true
+12-31 04:34:41.646  1142  1568 D ch_d2d  : isDeviceSupport: falsemIsChecked: false
+12-31 04:34:41.651  1142  1568 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-31 04:34:41.661  1142  1568 D RTTSettingsCtr: init controller
+12-31 04:34:41.664  1142  1568 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-31 04:34:41.687  1142  1568 W LocalMediaManager: BluetoothAdapter is null or muting expected device not exist
+12-31 04:34:41.702  1142  1568 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-31 04:34:41.712  1110  4945 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:41.712  1110  4945 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:41.712  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:41.712  1110  4945 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:41.712  1110  4945 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:41.712  1110  4945 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:41.712  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:41.712  1110  4945 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:41.722  1142  1568 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-31 04:34:41.722  1142  1568 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-31 04:34:41.725  1110  5605 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:41.725   482  5730 E StatsCompanionService: Could not get installer for package: com.google.android.trichromelibrary
+12-31 04:34:41.725   482  5730 E StatsCompanionService: android.content.pm.PackageManager$NameNotFoundException: com.google.android.trichromelibrary
+12-31 04:34:41.725   482  5730 E StatsCompanionService: 	at android.app.ApplicationPackageManager.getInstallSourceInfo(ApplicationPackageManager.java:2541)
+12-31 04:34:41.725   482  5730 E StatsCompanionService: 	at com.android.server.stats.StatsCompanionService.getInstallerPackageName(Unknown Source:1)
+12-31 04:34:41.725   482  5730 E StatsCompanionService: 	at com.android.server.stats.StatsCompanionService.lambda$informAllUids$0(Unknown Source:107)
+12-31 04:34:41.725   482  5730 E StatsCompanionService: 	at com.android.server.stats.StatsCompanionService.$r8$lambda$VOiYvFUkZmZjyfB0dWDMf-akDT0(Unknown Source:0)
+12-31 04:34:41.725   482  5730 E StatsCompanionService: 	at com.android.server.stats.StatsCompanionService$$ExternalSyntheticLambda1.run(Unknown Source:6)
+12-31 04:34:41.725   482  5730 E StatsCompanionService: 	at android.os.Handler.handleCallback(Handler.java:942)
+12-31 04:34:41.725   482  5730 E StatsCompanionService: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-31 04:34:41.725   482  5730 E StatsCompanionService: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-31 04:34:41.725   482  5730 E StatsCompanionService: 	at android.os.Looper.loop(Looper.java:288)
+12-31 04:34:41.725   482  5730 E StatsCompanionService: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: Get slice data from XML failed
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.accessibility.VibrationMainSwitchPreferenceController
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:362)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:332)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:165)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:122)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2511)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:525)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:295)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1244)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: Caused by: java.lang.reflect.InvocationTargetException
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:143)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	... 19 more
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1142_4,5,main] that has not called Looper.prepare()
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at android.os.Handler.<init>(Handler.java:227)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at android.os.Handler.<init>(Handler.java:194)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	at com.android.settings.accessibility.VibrationMainSwitchPreferenceController.<init>(VibrationMainSwitchPreferenceController.java:52)
+12-31 04:34:41.729  1142  1568 W SliceDataConverter: 	... 22 more
+12-31 04:34:41.735  1110  5605 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:41.765  1110  2129 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: Get slice data from XML failed
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.NetworkProviderSimsCategoryController
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:362)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:332)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:165)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:122)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2511)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:525)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:295)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1244)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.network.NetworkProviderSimsCategoryController.<init> [class android.content.Context, class java.lang.String]
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at java.lang.Class.getConstructor0(Class.java:2363)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at java.lang.Class.getConstructor(Class.java:1759)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:141)
+12-31 04:34:41.772  1142  1568 W SliceDataConverter: 	... 19 more
+12-31 04:34:41.793  1142  1568 W SliceData: Highlight menu key res is empty: com.android.settings.accessibility.AccessibilitySlicePreferenceController
+12-31 04:34:41.793  1142  1568 W SliceData: Highlight menu key res is empty: com.android.settings.accessibility.AccessibilitySlicePreferenceController
+12-31 04:34:41.793  1142  1568 W SliceData: Highlight menu key res is empty: com.android.settings.accessibility.AccessibilitySlicePreferenceController
+12-31 04:34:41.795  1142  1568 D SlicesIndexer: Indexing slices database took: 829
+12-31 04:34:41.802  1142  1568 D SettingsSliceProvider: Allowlisting 16 uris to 3 pkgs.
+12-31 04:34:41.811  1142  1568 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.812  1142  1568 D SettingsSliceProvider: Allowlisting 5 uris to 3 pkgs.
+12-31 04:34:41.858  1142  1568 D SettingsSliceProvider: onBindSlice start: content://com.android.settings.slices/action/auto_rotate
+12-31 04:34:41.859  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.860  1142  1568 V SettingsSliceProvider: onBindSlice end
+12-31 04:34:41.860  1142  1440 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/auto_rotate) in: 1
+12-31 04:34:41.877  1142  1425 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.878  1142  1425 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/gesture_double_tap_power) in: 1
+12-31 04:34:41.879  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.879  1142  1440 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/smart_battery) in: 0
+12-31 04:34:41.883  1142  1425 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.884  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.884  1142  1440 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionDetailPreferenceController
+12-31 04:34:41.884  1142  1440 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/os_firmware_version) in: 0
+12-31 04:34:41.884  1142  1425 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/screen_magnification_gestures_preference_screen) in: 1
+12-31 04:34:41.888  1330  1400 I Icing   : Indexing done com.google.android.gms-apps
+12-31 04:34:41.889  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.889  1142  1440 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-31 04:34:41.889  1142  1440 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/hardware_info_device_model) in: 0
+12-31 04:34:41.891  1142  1425 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.891  1142  1425 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/media_volume
+12-31 04:34:41.891  1142  1425 D SliceBroadcastRelay: Registering Uri for broadcast relay: content://com.android.settings.slices/action/volume_slices
+12-31 04:34:41.894  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.897  1142  1440 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/call_volume
+12-31 04:34:41.905  1142  5747 D SettingsSliceProvider: onSlicePinned: content://com.android.settings.slices/action/os_firmware_version
+12-31 04:34:41.907  1142  1142 D SettingsSliceProvider: Starting background worker for: content://com.android.settings.slices/action/media_volume
+12-31 04:34:41.907  1142  1142 D SliceBackgroundWorker: create instance: class com.android.settings.media.MediaOutputIndicatorWorker
+12-31 04:34:41.909  1142  1440 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/call_volume) in: 15
+12-31 04:34:41.909  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.910  1142  1440 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/ring_volume
+12-31 04:34:41.912  1142  1440 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/ring_volume) in: 3
+12-31 04:34:41.912  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.912  1142  1440 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionDetailPreferenceController
+12-31 04:34:41.914  1142  1440 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/os_firmware_version) in: 2
+12-31 04:34:41.914  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.914  1142  1440 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-31 04:34:41.917  1142  1440 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/hardware_info_device_model) in: 3
+12-31 04:34:41.917  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.919  1142  1440 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/ring_volume
+12-31 04:34:41.919  1142  1440 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/ring_volume) in: 2
+12-31 04:34:41.920  1142  1440 W LocalMediaManager: BluetoothAdapter is null or muting expected device not exist
+12-31 04:34:41.930  1142  1425 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/media_volume) in: 39
+12-31 04:34:41.931  1142  1425 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.934  1142  1425 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/separate_ring_volume
+12-31 04:34:41.935  1142  1425 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/separate_ring_volume) in: 4
+12-31 04:34:41.937  1330  1400 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-31 04:34:41.942  1142  1425 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.943  1142  1425 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/notification_volume
+12-31 04:34:41.943  1142  1425 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/notification_volume) in: 1
+12-31 04:34:41.951  1142  1425 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:41.951  1142  1425 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/alarm_volume
+12-31 04:34:41.953  1142  1425 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/alarm_volume) in: 2
+12-31 04:34:41.987  1330  1330 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.service.START pkg=com.google.android.gms }
+12-31 04:34:41.997  5246  5246 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10106; state: ENABLED
+12-31 04:34:42.017  1110  4945 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-31 04:34:42.022  1110  4945 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-31 04:34:42.022  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:42.022  1110  4945 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-31 04:34:42.022  1110  4945 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-31 04:34:42.023  1110  4945 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-31 04:34:42.023  1110  4945 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-31 04:34:42.023  1110  4945 I NamespaceManager: Package 1 name not found! Using module version.
+12-31 04:34:42.049  1142  1568 D WifiCallingSliceHelper: Wifi calling is either not provisioned or not enabled by Platform
+12-31 04:34:42.087  1142  1440 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:42.090  1142  1440 D SettingsSliceProvider: Built slice (content://android.settings.slices/action/battery_saver) in: 3
+12-31 04:34:42.091  1110  3944 I Nearby  : [MBleClient] Start ble scanning from NearbyDirect:BluetoothAdapterWrapper, context tag = nearby_messages [CONTEXT service_id=49 ]
+12-31 04:34:42.092  1110  3944 D BluetoothAdapter: isLeEnabled(): ON
+12-31 04:34:42.094  1012  1048 D BtGatt.GattService: stopScan() - queue size =2
+12-31 04:34:42.097  1012  1307 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10120]]
+12-31 04:34:42.097  1012  1307 D BtGatt.ScanManager: stop gattClientScanNative
+12-31 04:34:42.097  1012  1048 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-31 04:34:42.103  1012  1048 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:465 get_profile_interface: get_profile_interface: id = activity_attribution
+12-31 04:34:42.108  1110  1110 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.semanticlocation.service.START_ODLH pkg=com.google.android.gms }
+12-31 04:34:42.108  1012  1307 I bt_stack: [INFO:le_scanning_manager.cc(154)] Scan in shim layer stopped
+12-31 04:34:42.115  1012  1307 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+12-31 04:34:42.116  1012  1292 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-31 04:34:42.116  1012  1292 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-31 04:34:42.116  1012  1307 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+12-31 04:34:42.117  1012  1292 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-31 04:34:42.117  1012  1292 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-31 04:34:42.117  1012  1315 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:190 unregister_client: Client unregistered
+12-31 04:34:42.117  1012  1315 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:194 unregister_client: Cancelled address rotation alarm
+12-31 04:34:42.117  1012  1307 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+12-31 04:34:42.117  1012  1292 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-31 04:34:42.117  1012  1292 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-31 04:34:42.117  1012  1307 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+12-31 04:34:42.118  1012  1292 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-31 04:34:42.118  1012  1292 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-31 04:34:42.118  1012  1307 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+12-31 04:34:42.118  1012  1292 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-31 04:34:42.118  1012  1292 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-31 04:34:42.118  1012  1307 D BtGatt.ScanManager: configureRegularScanParams() - queue=1
+12-31 04:34:42.118  1012  1307 D BtGatt.ScanManager: configureRegularScanParams() - queue empty, scan stopped
+12-31 04:34:42.125  1142  1425 D SlicesIndexer: Slices already indexed - returning.
+12-31 04:34:42.127  1012  1048 D BtGatt.GattService: unregisterScanner() - scannerId=2
+12-31 04:34:42.127  1012  1048 I bt_stack: [INFO:le_scanning_manager.cc(148)] Unregister in shim layer, scanner_id:2
+12-31 04:34:42.129  1110  3944 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= OPPORTUNISTIC, filters size = 5 [CONTEXT service_id=49 ]
+12-31 04:34:42.129  1110  3944 D BluetoothAdapter: isLeEnabled(): ON
+12-31 04:34:42.138  1142  1425 D SettingsSliceProvider: Built slice (content://android.settings.slices/action/airplane_mode) in: 13
+12-31 04:34:42.145  4015  4166 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@d20aa91]
+12-31 04:34:42.146  4015  4166 I TestRunner: finished: usageStatsCountAnotherApp(app.focushome.ServicesTest)

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="app.focushome.VoiceCommandsTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-31T04:28:24" hostname="runnervmee2he" time="0.045">
+  <properties/>
+  <testcase name="spokenDurations" classname="app.focushome.VoiceCommandsTest" time="0.004"/>
+  <testcase name="focusAndSearch" classname="app.focushome.VoiceCommandsTest" time="0.007"/>
+  <testcase name="people" classname="app.focushome.VoiceCommandsTest" time="0.003"/>
+  <testcase name="anythingElseIsHandedOff" classname="app.focushome.VoiceCommandsTest" time="0.002"/>
+  <testcase name="openApps" classname="app.focushome.VoiceCommandsTest" time="0.002"/>
+  <testcase name="matchesAppNamesLoosely" classname="app.focushome.VoiceCommandsTest" time="0.009"/>
+  <testcase name="switches" classname="app.focushome.VoiceCommandsTest" time="0.002"/>
+  <testcase name="indianNumbersForWhatsApp" classname="app.focushome.VoiceCommandsTest" time="0.001"/>
+  <testcase name="numbersAndClock" classname="app.focushome.VoiceCommandsTest" time="0.004"/>
+  <testcase name="ownScreens" classname="app.focushome.VoiceCommandsTest" time="0.002"/>
+  <testcase name="timersAndAlarms" classname="app.focushome.VoiceCommandsTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
