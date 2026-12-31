@@ -16,6 +16,20 @@ android {
         versionCode = 1
         versionName = "0.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        ndk {
+            // Real phones (arm64) and the x86_64 emulator used for tests.
+            abiFilters += listOf("arm64-v8a", "x86_64")
+        }
+    }
+
+    // The NDK the GitHub build machine has. Elsewhere, the default from the Android SDK.
+    System.getenv("ANDROID_NDK_LATEST_HOME")?.let { ndkPath = it }
+
+    externalNativeBuild {
+        cmake {
+            path = file("src/main/cpp/CMakeLists.txt")
+            version = "3.22.1"
+        }
     }
 
     buildTypes {
@@ -32,6 +46,7 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
     lint {
         abortOnError = true

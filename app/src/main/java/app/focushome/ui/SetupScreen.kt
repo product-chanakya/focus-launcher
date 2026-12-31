@@ -39,6 +39,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import app.focushome.MainViewModel
 import app.focushome.data.Usage
+import app.focushome.voice.ModelStore
+import app.focushome.voice.VoiceActivity
 import kotlin.math.roundToInt
 
 @Composable
@@ -188,6 +190,24 @@ fun SetupScreen(vm: MainViewModel) {
                 TextButton(onClick = {
                     afterSettings.launch(Intent(Settings.ACTION_MANAGE_DEFAULT_APPS_SETTINGS))
                 }) { Text("Open default apps") }
+            }
+        }
+
+        item { HorizontalDivider(Modifier.padding(vertical = 12.dp)) }
+
+        item {
+            val voiceReady = remember { ModelStore.ready(ctx) }
+            Column {
+                Text("Voice commands", style = MaterialTheme.typography.titleMedium)
+                Text(
+                    if (voiceReady) "Ready. Tap Voice on the home screen, or press your assistant button once Focus Home is the default assistant. Works offline."
+                    else "Needs a one-time 35 MB download of the English speech model. After that it works offline, and nothing you say leaves the phone.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = muted,
+                )
+                TextButton(onClick = {
+                    ctx.startActivity(Intent(ctx, VoiceActivity::class.java))
+                }) { Text(if (voiceReady) "Try voice" else "Set up voice") }
             }
         }
 

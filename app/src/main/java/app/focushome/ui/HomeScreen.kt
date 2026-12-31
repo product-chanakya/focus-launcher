@@ -1,5 +1,6 @@
 package app.focushome.ui
 
+import android.content.Intent
 import android.text.format.DateFormat
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -32,6 +33,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import app.focushome.voice.VoiceActivity
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
 import app.focushome.MainViewModel
@@ -119,6 +121,9 @@ fun HomeScreen(vm: MainViewModel, onOpen: (String) -> Unit) {
             TextButton(onClick = { onOpen("drawer") }) { Text("All apps") }
             TextButton(onClick = { onOpen("insights") }) { Text("Insights") }
             TextButton(onClick = { onOpen("setup") }) { Text("Setup") }
+            TextButton(onClick = {
+                ctx.startActivity(Intent(ctx, VoiceActivity::class.java))
+            }) { Text("Voice") }
         }
     }
 }

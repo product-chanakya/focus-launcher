@@ -9,6 +9,16 @@
         android:name="android.permission.QUERY_ALL_PACKAGES"
         tools:ignore="QueryAllPackagesPermission" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Voice: the one-time speech model download, the microphone, and the commands it runs. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM" />
+
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false" />
 
     <application
         android:name=".FocusApp"
@@ -40,9 +50,9 @@
             android:excludeFromRecents="true"
             android:taskAffinity="" />
 
-        <!-- The assistant picker. ASSIST lets it be picked as the default digital assistant. -->
+        <!-- Voice commands. ASSIST lets Focus Home be picked as the default digital assistant. -->
         <activity
-            android:name=".assist.AssistPickerActivity"
+            android:name=".voice.VoiceActivity"
             android:exported="true"
             android:excludeFromRecents="true"
             android:taskAffinity=""
@@ -56,6 +66,14 @@
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
+
+        <!-- Picks which assistant app to open. -->
+        <activity
+            android:name=".assist.AssistPickerActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.FocusHome.Picker" />
 
         <!-- Reads notifications to let VIPs through and hold the rest for the digest. -->
         <service
